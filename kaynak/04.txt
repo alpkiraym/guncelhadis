@@ -1,0 +1,65 @@
+# Selefîliğin Hadis Anlayışı
+> Selefî hadis anlayışının altı temel ilkesi, model kurucuları, bu anlayışa yöneltilen eleştiri ve Elbânî'nin bazı hadis yorumları.
+
+## Selefîliğin Hadis Anlayışının Temel İlkeleri
+¶ Selefîliğin hadis anlayışını başlıklar halinde şu şekilde incelemek mümkündür:
+| İlke | Özü
+| Hadis ve eserin önceliği | Rey ve içtihat yerine Hz. Peygamber'den ve ashabından gelen rivayetler esas alınır
+| Re'y ve kıyas karşısında hadisin üstünlüğü | Zayıf hadis dahi kıyastan (rey) üstün tutulur
+| Haber-i vâhidin ilim ifade etmesi | Âhâd haberler de kesin bilgi ifade eder
+| Kur'an ve sünnetin eşitliği ilkesi | Sünnet, Kur'an ile eşit kategoride "nas" başlığı altındadır
+| Sünnetin vahiy olması | Sünnet bütünüyle vahiy mahsulüdür
+| Te'vilin reddi ve zâhirî anlayış | Haberî sıfatlar te'vil edilmez, zâhiri kabul edilir
+### Hadis ve Eserin Önceliği
+- Selefî düşüncenin temelinde "Ehl-i eser ile Ehl-i rey" ayrışması yatmaktadır.
+- Selefîler (ehl-i eser) nasların yorumlanmasında ve hüküm çıkarılmasında rey ve içtihat yerine Hz. Peygamber'den ve ashabından gelen rivayetlerin esas alınmasını savunmuşlardır.
+### Re'y ve Kıyas Karşısında Hadisin Üstünlüğü
+- Rey ve kıyas şüpheli ve tehlikeli kabul edilir.
+- Selefî metodolojide zayıf hadis dahi, insanların şahsî görüşü olan kıyastan (rey) üstün tutulur.
+- Selefî metodolojiye göre din, Hz. Peygamber'i ve ashabını taklitten ibarettir ve bu taklit ancak hadis yoluyla mümkündür.
+### Haber-i Vâhidin İlim İfade Etmesi
+- Selefî metodolojide sadece mütevâtir haberlerin değil, âhâd haberlerin de kesin bilgi ifade ettiği anlayışı hâkimdir.
+- Bu yaklaşım akaid konularında dahi âhâd hadislerin kullanılmasına kapı aralamış ve Selefîlerin itikâdî konularda kelamcılardan ayrışmasına neden olmuştur.
+### Kur'an ve Sünnetin Eşitliği İlkesi
+- Selefî düşünceyi diğer İslâm mezheplerinden ayıran en belirgin özelliklerden biri, sünneti hiyerarşik olarak Kur'an ile eşit kategoride "nas" başlığı altında birleştirmeleridir.
+- Bu eşitlik anlayışı gereği, Selefîlere göre sünnet, Kur'an'ın âmm hükümlerini tahsis edebilir ve mutlak hükümlerini kayıtlayabilir.
+### Sünnetin Vahiy Olması
+- Selefîler, sünnetin bütünüyle vahiy mahsulü olduğuna inanırlar.
+- Selef imamlarına göre, Sünnet bütünüyle tıpkı Kur'an gibi vahiyle nazil olmuştur. Aradaki tek fark Kur'an'ın vahy-i metlüv, Sünnet'in gayr-i metlüv olması…
+### Te'vilin Reddi ve Zâhirî Anlayış
+¶ Selefîler, naslarda geçen haberî sıfatların (el, yüz, inmek vb.) te'vil edilmesine karşı çıkarlar. Bu gibi ifadelerin manasının Allah'a havale edilmesi ve zâhirinin kabul edilmesi esastır.
+* Selefî düşüncenin temelinde "Ehl-i eser ile Ehl-i rey" ayrışması yatar.
+* Selefî metodolojide zayıf hadis dahi kıyastan (rey) üstün tutulur; din, Hz. Peygamber'i ve ashabını taklitten ibarettir ve bu ancak hadis yoluyla mümkündür.
+* Selefîlere göre âhâd haberler de kesin bilgi ifade eder; bu, akaidde âhâd hadis kullanılmasına ve kelamcılardan ayrışmaya yol açmıştır.
+* Selefîler sünneti Kur'an ile eşit kategoride "nas" başlığı altında birleştirir; sünnet Kur'an'ın âmmını tahsis, mutlakını takyid edebilir.
+* Selefîlere göre sünnet bütünüyle vahiy mahsulüdür; fark, Kur'an'ın metlüv, sünnetin gayr-i metlüv olmasıdır.
+* Selefîler haberî sıfatların (el, yüz, inmek) te'viline karşı çıkar; mana Allah'a havale edilir, zâhir kabul edilir.
+
+## Selefîliğin Hadis Anlayışında Model Kurucular
+| Dönem | Model kurucu
+| Mütekaddim dönem | Ahmed b. Hanbel
+| Müteahhir dönem | İbn Hazm, İbn Teymiyye
+| Son dönem | Muhammed b. Abdülvehhâb ve Nâsırüddîn el-Elbânî
+- Mütekaddim dönem: Ahmed b. Hanbel'dir.
+- Müteahhir dönem: İbn Hazm, İbn Teymiyye'dir.
+- Son dönem: Muhammed b. Abdülvehhâb ve Nâsırüddîn el-Elbânî'dir.
+!! Selefî hadis anlayışı dinamiklik ve sürekliliği öldürür. Halbuki zaman geçtikçe yeni hükümler vs. ortaya çıkıyor. Bir diğer husus da selef uleması daha çok senet tenkidi ile uğraşmışlar, metni ihmal etmişlerdir.
+* Selefî hadis anlayışında model kurucular: mütekaddim dönemde Ahmed b. Hanbel; müteahhir dönemde İbn Hazm ve İbn Teymiyye; son dönemde Muhammed b. Abdülvehhâb ve Nâsırüddîn el-Elbânî.
+* Eleştiri: Selefî hadis anlayışı dinamiklik ve sürekliliği öldürür; selef uleması daha çok senet tenkidiyle uğraşmış, metni ihmal etmiştir.
+
+## Elbânî'nin Hadisleri Yorumu
+1. Allah'tan başkasına yemin etmenin şirke, küfre düşmesi. (Şirkten kasıt amelî şirktir, itikâdî değil.)
+2. "Ümmetin ihtilafı rahmettir." (Senet itibariyle hadis zayıftır. İhtilaf rahmet olsaydı ittifak gazap olmuş olurdu.)
+3. Hz. Ömer'in Abbas b. Abdülmuttalib ile istiskâ ve tevessülü. (Hadis sahihtir. Elbânî ve İbn Teymiyye ilgili hadiste dua ve şefaat terkiplerini takdir ederek "Peygamberimizin amcasının duasıyla" anlamında olduğunu, dolayısıyla bunun zat ile değil dua nitelikli bir tevessül olduğunu söylerler.)
+4. Ölüye Yâsîn okumak hadisi. (Hadis zayıftır; bununla ölmek üzere olan kimsenin kastedildiğini söyler.)
+5. Tembellikten namazı terk eden kâfir olur. (Bu Ahmed b. Hanbel'e aittir.)
+| Rivayet / mesele | Elbânî'nin yorumu
+| Allah'tan başkasına yemin etmek | Şirk amelî şirktir, itikâdî değil
+| Ümmetin ihtilafı rahmettir | Senet itibariyle zayıftır
+| Hz. Ömer'in Abbas ile tevessülü | Sahihtir; zat ile değil dua nitelikli tevessüldür
+| Ölüye Yâsîn okumak | Zayıftır; ölmek üzere olan kimse kastedilir
+| Tembellikten namazı terk eden kâfir olur | Ahmed b. Hanbel'e aittir
+* Elbânî'ye göre Allah'tan başkasına yemin etmekteki şirk amelî şirktir, itikâdî değil.
+* "Ümmetin ihtilafı rahmettir" hadisi senet itibariyle zayıftır; ihtilaf rahmet olsaydı ittifak gazap olurdu.
+* Hz. Ömer'in Abbas ile tevessülü sahihtir; Elbânî ve İbn Teymiyye'ye göre zat ile değil dua nitelikli bir tevessüldür.
+* Ölüye Yâsîn okuma hadisi zayıftır; ölmek üzere olan kimse kastedilir.

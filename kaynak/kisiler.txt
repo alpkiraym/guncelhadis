@@ -1,0 +1,35 @@
+# Kişi eşleştirme listesi (eşleştirme oyunu, "kimdir?" soruları ve sözlüğün Kişiler sekmesi).
+# Biçim: <ünite no> | <bölüm başlığı (ünite dosyasındaki ## başlıkla aynı)> | <ifade: "… kimdir?" diye sorulacak> | <kişi>
+# İfadelerde virgül kullanılmaz. Bütün bilgiler ünite metinlerinden alınmıştır.
+1 | 1. İddia: Din Kat'î Olmalıdır, Sünnet Zannîdir | Kat'î haram bir fiilin zannî bir delille (iki şahidin şahitliği) hukuken mübah hale gelebileceği örneğini veren imam | İmam Şâfiî
+1 | 4. İddia: Hz. Peygamber Hadis Yazımını Yasaklamıştır | Hz. Peygamber'in "Yaz…" diye hitap ederek sünnetin yazılmasının meşruiyetini gösterdiği sahâbî | Abdullah b. Amr
+3 | 2. İddia: Fakir ve Midesine Düşkün Biri Olduğu | Ebû Hüreyre'nin Yemen'de Müslüman olmasına aracılık eden | Tufeyl b. Amr
+3 | 3. İddia: Hz. Ömer'in Onu Kamçıyla Vurması | Hz. Ömer'in Ebû Hüreyre'ye vurduğu rivayetini ortaya atan Mu'tezile mensubu | Ebû Ca'fer el-İskâfî
+3 | 3. İddia: Hz. Ömer'in Onu Kamçıyla Vurması | Ebû Hüreyre'yi Bahreyn'e vali tayin eden ve sonra tekrar valilik teklif eden halife | Hz. Ömer
+4 | Selefîliğin Hadis Anlayışında Model Kurucular | Selefî hadis anlayışında mütekaddim dönemin model kurucusu | Ahmed b. Hanbel
+4 | Elbânî'nin Hadisleri Yorumu | Elbânî ile birlikte Hz. Ömer'in Abbas ile tevessülünü zat ile değil dua nitelikli bir tevessül sayan | İbn Teymiyye
+4 | Elbânî'nin Hadisleri Yorumu | "Ümmetin ihtilafı rahmettir" hadisinin senet itibariyle zayıf olduğunu söyleyen son dönem Selefî model kurucusu | Nâsırüddîn el-Elbânî
+4 | Elbânî'nin Hadisleri Yorumu | "Tembellikten namazı terk eden kâfir olur" sözünün sahibi | Ahmed b. Hanbel
+6 | Kur'an ve Sünnet İlişkisi | Haber-i vâhidle ilimde (itikatta) amel edilmeyip amelî konularda amel edileceğini söyleyen | Tûsî
+6 | Kur'an ve Sünnet İlişkisi | Haber-i vâhidin Kur'an'ı tahsis ve takyîd edebileceğini savunan müteahhir Şiî âlim | Allâme Hillî
+6 | Kur'an ve Sünnet İlişkisi | Meşhur ve mütevâtir haberin Kur'an'ı nesh edebileceğini ama haber-i vâhidin edemeyeceğini söyleyen | Şerîf Murtazâ
+6 | Kur'an ve Sünnet İlişkisi | Velâyet-i fakihe örnek olarak verilen idareci | Humeyni
+6 | Şiî Hadis Tasnifi ve Kütüb-i Erbaa | Kütüb-i Erbaa'dan el-Kâfî'nin müellifi | Küleynî
+6 | Şiî Hadis Tasnifi ve Kütüb-i Erbaa | Kütüb-i Erbaa'dan Men lâ yahduruhu'l-fakîh'in müellifi | Şeyh Sadûk (Kummî)
+6 | Şiî Hadis Tasnifi ve Kütüb-i Erbaa | Kütüb-i Erbaa'dan Tehzîbü'l-ahkâm ve el-İstibsâr'ın müellifi | Tûsî
+7 | Sünnet / Hadis Hakkındaki Temel İddiaları | Sünnet kavramının Câhiliye'den beri kullanıldığını ve ilk İslâm cemaatinin yaşayan tatbikatı olduğunu ileri süren oryantalist | Goldziher
+7 | Senetler Hakkındaki Temel İddiaları | İsnadların müşterek râvi ile Hz. Peygamber arasındaki kısmının uydurma olduğunu ileri süren oryantalist | Schacht
+7 | Râviler ve Sahâbenin Adaleti Hakkındaki Temel İddiaları | Nâfi'nin tarihî bir kişi olduğunu tartışmalı bulan oryantalist | Juynboll
+7 | Râviler ve Sahâbenin Adaleti Hakkındaki Temel İddiaları | Goldziher'e göre Emevî yöneticilerinin emriyle uydurma hadisler yazan | Zührî
+8 | Kur'âniyyûn Akımı ve Hadis Anlayışları | Kur'âniyyûn ekolünün kurucusu olup 1902'de Lahor'da Ehlü'z-Zikr ve'l-Kur'ân cemaatini kuran | Abdullah Çekrâlevî
+8 | Dönemler | Dönemler listesinde h. 204 ve "Nâsırü's-sünne" ile anılan | İmam Şâfiî
+8 | Dönemler | Dönemler listesinde Aligarh ile anılan | Sir Seyyid Ahmed Han
+8 | Dönemler | Dönemler listesinde Mısır ve Menâr Dergisi ile anılan | Tevfik Sıdkî
+8 | Dönemler | Dönemler listesinde tâbiînden (h. 87) olarak anılan | Mutarrif eş-Şıhhîr
+8 | Dönemler | Dönemler listesinde sahâbe olarak anılan | İmrân b. Husayn
+8 | Kur'âniyyûn Akımının Görüşleri | Kur'âniyyûn'u hadis yönünden inceleyen | İbrahim Hatiboğlu
+8 | Kur'âniyyûn Akımının Görüşleri | Kur'âniyyûn'a reddiye olarak anılan Hint Alt Kıtası Tefsir ve Düşünce Ekolleri eserinin sahibi | Abdulhamit Birışık
+10 | Mehdî | Sadece 8 Mehdî rivayetinin sahih veya hasen olduğunu tespit eden | Bestevî
+10 | Nüzûl-i Îsâ | Nüzûl-i Îsâ hadislerini âhâd sayan 2. görüşü Ebû Reyye ve İzzet Derveze ile birlikte benimseyen | Ahmed Emin
+10 | Nüzûl-i Îsâ | Nüzûl hadislerini manevî şahsiyetin ve değerlerin yeniden canlanması şeklinde te'vil eden 3. görüşü Reşîd Rızâ ile birlikte benimseyen | Muhammed Abduh
+10 | Nüzûl-i Îsâ | 4. görüşe göre âhir zamanda gelecek Mesih olduğu ileri sürülen | Gulâm Ahmed Kâdiyânî

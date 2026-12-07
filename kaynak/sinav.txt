@@ -1,0 +1,89 @@
+# Soru–cevap çalışması. Geçmiş sınav sorusu yok (kullanıcı kararı).
+# [Grup başlığı] · ? soru · > ünite:bölüm başlığı · = cevap satırı · ! not
+# Cevaplar yalnızca ünite metinlerinden alınmıştır.
+
+[Defterdeki sorular]
+? Sünneti inkâr edenlerin iddialarını ve bunlara verilebilecek cevapları yazınız.
+> 1:Sünneti İnkâr Edenlerin İddiaları
+> 1:1. İddia: Din Kat'î Olmalıdır, Sünnet Zannîdir
+> 1:5. İddia: Allah Yalnızca Zikri Koruyacaktır
+= 1) Din kat'î olmalı, sünnet zannîdir: Kur'an'ın yasakladığı zan kesin hakikat karşısındaki temelsiz kanaattir ve iman-tevhid alanıyla ilgilidir; Kur'an da delâlet bakımından her zaman kat'î değildir; Allah Peygamber'e itaati emrettiği için haber-i vâhide de uymakla mükellefiz.
+= 2) En'âm 38 (kitapta hiçbir şey eksik bırakılmadı): Ayet sünnete uymamakla ilgili inmemiştir; maksat genel ilkeler ve temel prensiplerdir; kitaptan levh-i mahfûz da anlaşılabilir.
+= 3) Tek vahiy Kur'an vahyidir: Hz. Peygamber'in hanımına gizlice söylediği sözün kendisine haber verilmesi ve bu sözün Kur'an'da yer almaması Kur'an dışı vahyi ispat eder.
+= 4) Hadis yazımı yasaklanmıştır: Yazmaya izin veren ve fiilen yazıldığını gösteren rivayetler daha güçlü ve fazladır; yasak geçici bir tedbirdir; Abdullah b. Amr'a "Yaz…" buyrulmuştur.
+= 5) Allah yalnızca zikri koruyacaktır: Ayet sünnetin reddine dair bir ifade içermez; mübeyyen korunup mübeyyin korunmadı denemez; Kur'an'ı nakleden sahâbeye hadiste güvenmemek mantığa aykırıdır.
+= 6) "Kur'an'a uyuyorsa bendendir" rivayeti: Bâtıldır, sahih değildir.
+
+? Hadisçilerin sahâbenin tamamını âdil kabul etmelerine yöneltilen eleştirileri ve bunlara verilen cevapları yazınız.
+> 2:Sahâbenin Tamamını Âdil Kabul Etmeye Yöneltilen Eleştiriler
+> 2:Sonuç: Sahâbenin Adaletinden Kasıt
+= 1) Muhakkiklerin değil cumhurun görüşüdür: Bunu 4 mezhep imamı, Buhârî–Müslim, Ehl-i sünnetin neredeyse tamamı, selefin tamamı ve halefin çoğu kabul etmiştir; ayrıca adalet anlayışı Kur'an ve sünnete dayanır.
+= 2) Kur'an'da sahâbe yerilmektedir: Eleştirilenler münafıklardır; "hepsi âdildir" sözü hata yapmazlar demek değildir, tevbe adaleti yeniden tesis eder; havz başından kovulacaklar mürtedlerdir.
+= 3) Sahâbe birbirine yalan ve küfür isnat etmiştir: "Kezebe" çoğu zaman "yanıldı, hata etti" anlamındadır; ithamlar ictihâdî, siyasî veya lafzî sertlik bağlamındadır.
+= 4) Mutlak adalet insan tabiatına aykırıdır: Ehl-i sünnetin adalet anlayışı masumiyet değildir; ancak hiçbir sahâbî bilerek yalan uydurup Hz. Peygamber'e isnat etmez.
+= Sonuç: Sahâbenin adaletinden kasıt, Hz. Peygamber adına bilerek yalan söylememeleri, yalancılıktan kaçınmaları ve büyük günah işleseler bile tevbe edip ısrar etmemeleridir.
+
+? Günümüzde özellikle hadisler hakkında şüphe saçmanın bir yolu da Ebû Hüreyre aleyhinde bir iftiradan geçiyor. Söz konusu bu iftiraları açıklar mısınız?
+> 3:Ebû Hüreyre Aleyhindeki İftiralar
+> 3:Sonuç
+= 1) Hayalî şahsiyet iddiası: İsmin tam bilinmemesi kişinin var olmadığını göstermez (Ebû Ubeyde, Ebü'd-Derdâ).
+= 2) Fakir ve midesine düşkün olduğu: Yıllar önce Yemen'de Tufeyl b. Amr aracılığıyla Müslüman olmuştur; Medine'ye geldiğinde Müslümanlar zaten sıkıntı içindeydi.
+= 3) Hz. Ömer'in onu kamçıyla vurduğu: Rivayeti Mu'tezilî Ebû Ca'fer el-İskâfî ortaya atmıştır; Hz. Ömer herkesi çok rivayetten sakındırmıştır; güvenilmez bulsaydı Bahreyn'e vali yapmazdı.
+= 4) 3-4 yılda 5374 hadis: Sürekli Peygamber'in yanındaydı; tekrarlar çıkınca sayı 1579'a düşer; duymadıklarını diğer sahâbîlerden öğrenmiştir.
+= 5) Bahreyn valiliğinde hırsızlık: 20.000 dirhemin kaynağını ticaret, atların üremesi ve maaş birikimi olarak açıklamış; Hz. Ömer suçsuz bulup tekrar valilik teklif etmiştir.
+= Sonuç: İftiraların temelinde onun Sünnet'in büyük kısmını taşıması yatar; hadis karşıtları onu itibarsızlaştırarak Sünnet'i devre dışı bırakmayı hedefler.
+
+? Selefîliğin hadis anlayışı hakkında bilgi veriniz.
+> 4:Selefîliğin Hadis Anlayışının Temel İlkeleri
+> 4:Selefîliğin Hadis Anlayışında Model Kurucular
+= Başlıklar halinde: (1) Hadis ve eserin önceliği — Ehl-i eser/Ehl-i rey ayrışması, rey yerine rivayetin esas alınması; (2) Re'y ve kıyas karşısında hadisin üstünlüğü — zayıf hadis dahi kıyastan üstündür; (3) Haber-i vâhidin ilim ifade etmesi — akaidde âhâd hadis kullanımı; (4) Kur'an ve sünnetin eşitliği — "nas" başlığı altında, sünnet tahsis ve takyid edebilir; (5) Sünnetin vahiy olması — fark metlüv / gayr-i metlüv; (6) Te'vilin reddi ve zâhirî anlayış.
+= Model kurucular: mütekaddim dönemde Ahmed b. Hanbel; müteahhir dönemde İbn Hazm ve İbn Teymiyye; son dönemde Muhammed b. Abdülvehhâb ve Nâsırüddîn el-Elbânî.
+= Eleştiri: Dinamiklik ve sürekliliği öldürür; selef uleması daha çok senet tenkidiyle uğraşıp metni ihmal etmiştir.
+
+? Mu'tezile'nin sünnet ve hadis anlayışını kısaca yazınız.
+> 5:Mu'tezile'nin Sünnet ve Hadis Anlayışı
+= Mu'tezile İslâm akaidini aklî yöntemlerle açıklayan bir kelam okuludur; bilgi kaynakları akıl, Kur'an, Sünnet ve icmâdır; inanç sistemi tevhid ve adl üzerine kuruludur.
+= Sünnet ve hadis delildir; ancak inanç esaslarında yalnızca mütevâtir hadisler delil sayılır, âhâd haberler fıkhî ve amelî konularda kabul edilir. Mezhebin bütünü hadis ve sünneti inkâr etmez.
+= Hadis rivayetindeki rolünün zayıflığı kelamı temel uğraş alanı seçmesindendir; fıkıh, tefsir ve ahlakta hadis kullanımı Ehl-i sünnet'ten farklı değildir. Metin tenkidine büyük önem vermiş, sened tenkidini ihmal ettiği için eleştirilmiştir.
+
+? Şia'nın hadis anlayışını kısaca ifade ediniz.
+> 6:Sonuç (Sorulsa Kısaca Nasıl İfade Edebiliriz)
+> 6:Şia'ya Göre Sünnet: Tanımı, Sınırları ve Kaynakları
+= Dikkat çeken ilk husus sünnet tanımıdır: Hz. Peygamber veya Masumlardan birinin sözü, fiili veya takriri.
+= Bu tanımdan hareketle Hz. Ali taraftarlarının rivayetleri hariç sahâbînin büyük bölümünün rivayetini reddetme üslûbu hâkimdir; kabul edilen hadislerin masum imamlar yoluyla gelmesi şart koşulur.
+= Hadis tasnifi dikkat çekicidir: sahih, hasen, muvassak, zayıf.
+= Kütüb-i Sitte'nin muâdili olarak Kütüb-i Erbaa'yı ortaya koymuşlardır: el-Kâfî, Men lâ yahduruhu'l-fakîh, Tehzîbü'l-ahkâm, el-İstibsâr.
+
+[Konu soruları]
+? Oryantalistlerin hadis hakkındaki temel iddialarını yazınız.
+> 7:Sünnet / Hadis Hakkındaki Temel İddiaları
+> 7:Senetler Hakkındaki Temel İddiaları
+> 7:Râviler ve Sahâbenin Adaleti Hakkındaki Temel İddiaları
+> 7:Hadis Literatürü Hakkındaki Temel İddiaları
+= Sünnet/hadis: "tradition" tabiri; Goldziher'e göre sünnet ilk İslâm cemaatinin yaşayan tatbikatıdır.
+= Senetler: İsnadlar büyük oranda uydurulmuştur; Schacht'a göre müşterek râvi ile Hz. Peygamber arasındaki kısım uydurmadır.
+= Râviler ve sahâbe: Hayalî râviler uydurulmuştur; sahâbe yararlı gördükleri sözleri Peygamber adına uydurmuştur; Juynboll'a göre Nâfi'nin tarihîliği tartışmalıdır, Goldziher'e göre Zührî Emevîler lehine hadis uydurmuştur.
+= Literatür: Hadisler hicrî 2. asırda ortaya çıkarılmıştır; hadis kitaplarına güvenilemez ve metin tenkidi yapılmamıştır.
+? Kur'âniyyûn akımını tanıtınız.
+> 8:Kur'âniyyûn Akımı ve Hadis Anlayışları
+> 8:Hadis Anlayışları
+> 8:Kur'âniyyûn Akımının Görüşleri
+= "İslâm yalnızca Kur'an'dan ibarettir" görüşünü benimseyen, Kur'an'ı tek kaynak kabul eden anlayıştır. Kurucusu Abdullah Çekrâlevî'dir; 1902'de Lahor'da Ehlü'z-Zikr ve'l-Kur'ân cemaatini kurmuştur.
+= Onlara göre sünnet bağımsız şer'î delil değildir; Peygamber'in tek görevi tebliğdir; ibadetler dahil tüm pratik Kur'an'dan belirlenir; çoğunluk hadis külliyatını toptan reddeder ("Kur'an bize yeter").
+= Görüşleri: Kur'an'da nesih yoktur, hadis ve içtihatla amel şirktir; Resûl'e itaat ayetleri Merkez-i Millet otoritesidir; Peygamber'in Kur'an dışında mucizesi ve şefaat hakkı yoktur.
+? "Kadın akıl ve din bakımından eksik midir?" sorusunu ilgili rivayetler çerçevesinde açıklayınız.
+> 9:Kadın Akıl ve Din Bakımından Eksik midir?
+> 9:3. "…Aklı ve Dini Eksik Başka Bir Varlık Görmedim…"
+> 9:4. "Kadının Şahitliği, Erkeğin Şahitliğinin Yarısı Değil midir?"
+= Fark kadının insanlık, şeref ve haysiyetiyle ilgili değildir; hadisin isnâd ve metin bakımından aidiyetinde problem yoktur.
+= "Sadaka verin" kulluğa teşviktir; "cehennem halkının çoğunluğu" ifadesi terhîb, tahvîf, vaaz ve irşaddır.
+= Akıl eksikliği doğuştan noksanlık değil, amelî aklın fonksiyonunda ve tezahüründedir; din eksikliği hayız halleriyle ilgilidir ve nisbîdir (ekmel / kâmil). Hadis bütün kadınları içine alan mutlak bir hüküm değildir.
+= Şahitlikte iki kadının istenmesinin sebebi akli eksiklik değil, duygusallık ve heyecanın unutma ya da yanılmaya yol açabilme ihtimalidir.
+? Nüzûl-i Îsâ hakkındaki görüşleri yazınız.
+> 10:Nüzûl-i Îsâ
+> 10:Nüzûl-i Îsâ Hakkında Değerlendirme
+= 1. görüş: Ruh ve bedeniyle yükseltilmiştir; inecek, Deccâl'i öldürecek, adaleti sağlayacaktır (Ehl-i Sünnet kelamcılar, Selefiyye, Şia).
+= 2. görüş: Tabiî ölümle ruhen yükseltilmiştir; hadisler âhâddır, hatm-i nübüvvete ve Sünnetullah'a aykırıdır (Mu'tezile, Ahmed Emin, Ebû Reyye, İzzet Derveze).
+= 3. görüş: Ruhu kabzedilmiştir; hadisler manevî şahsiyetin ve değerlerin canlanması şeklinde te'vil edilir (Abduh, Reşîd Rızâ).
+= 4. görüş: Keşmir'de ölmüştür, Mesih Gulâm Ahmed Kâdiyânî'dir; delile dayanmadığı için kabul görmez.
+= İhtilafın temel nedeni Kur'an'da açık beyanın olmaması ve "teveffî" ifadesinin farklı yorumlanmasıdır.

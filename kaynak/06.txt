@@ -1,0 +1,111 @@
+# Şia'nın Hadis Anlayışı
+> Şia'ya göre sünnetin tanımı, sınırları ve kaynakları; masumların neden hüccet sayıldığı; Kur'an–sünnet ilişkisi; Ahbârî–Usûlî ayrımı; Şiî hadis tasnifi ve Kütüb-i Erbaa.
+
+## Şia'nın Hadise Yaklaşımı
+- Şia'yı Ehl-i Sünnet'ten ayıran asıl nokta, gerek teorik gerekse pratikte Sünnet'in ne olduğu, sınırları, mevcut rivayetler ve bunların nasıl anlaşılacağı gibi hususlardır.
+
+## Şia'ya Göre Sünnet: Tanımı, Sınırları ve Kaynakları
+: Sünnet (Şia'ya göre) = Şia'da sünnet genel olarak Hz. Peygamber veya Masumlardan birinin sözü, fiili veya takriri olarak tanımlanır.
+: Masum (Şia'da) = Şia'da masum ifadesi ile Hz. Peygamber, kızı Fâtıma ve damadı Hz. Ali ile bu ikisinin soyundan gelen 11 imam olmak üzere 14 kişi anlaşılır. Buna çârdeh ma'sûm-i pâk denir.
+- Bu tanımda, Hz. Peygamber'in yanı sıra masum imamların söz, fiil ve takrirlerinin bulunması, Ehl-i Sünnet bakış açısı düşünüldüğünde en ayırıcı vasıftır.
+- Tanımda dikkat çeken diğer bir husus: Sahâbe söz ve uygulamalarının tanımda yer almamasıdır. Şia mezhebindeki genel kabul, Hz. Ali taraftarlarının rivayet ettikleri hadisler hariç, sahâbîlerin büyük bir bölümünün rivayet ettiği hadisleri reddetmektir.
+- Kur'an ve Sünnet, Müslümanların masum imamlara itaat etmelerini, onları takip etmelerini emreder. Pratik olarak müminler, Sünnet'in sübutu ve anlaşılması için İmamlara muhtaçtırlar. Dolayısıyla Şiîler kabul ettikleri hadislerin masum olduklarına inandıkları imamlar yoluyla gelmesini şart koşmuşlardır.
+* Şia'yı Ehl-i Sünnet'ten ayıran asıl nokta, teorik ve pratikte Sünnet'in ne olduğu, sınırları, mevcut rivayetler ve bunların nasıl anlaşılacağıdır.
+* Şia'da sünnet: Hz. Peygamber veya Masumlardan birinin sözü, fiili veya takriridir.
+* 14 masum (çârdeh ma'sûm-i pâk): Hz. Peygamber, Hz. Fâtıma, Hz. Ali ve onların soyundan gelen 11 imam.
+* Şia'nın sünnet tanımında sahâbenin söz ve uygulamaları yer almaz; Hz. Ali taraftarlarınınkiler hariç sahâbe rivayetleri reddedilir.
+* Şiîler kabul ettikleri hadislerin masum imamlar yoluyla gelmesini şart koşar.
+
+## Şia'ya Göre Masumlar Neden Hüccettir
+### 1. Teorik açıdan
+- a) Ayette Allah celle celâlühûnun Ehl-i beyti temiz kıldığı geçiyor. Bundan dolayı masumdurlar. Bize göre ise ayette geçen Ehl-i beytten maksat Hazreti Peygamber'in hanımlarıdır. Sizin dediğinizi kabul etsek bile bu masumiyete delâlet etmez.
+- b) Sünnetten delil ise Sekaleyn hadisi: Bu hadisin bazı versiyonlarında açıkça Ehl-i beyt ifadesi geçmektedir. Bize göre hadisin meşhur rivayetinde ifade Sekaleyn'dir. Bundan maksat da Kur'an ve sünnettir. Sizin versiyonu kabul etsek bile bu masumiyete delâlet etmez, Ehl-i beytin hürmete lâyık olduğunu gösterir.
+### 2. Pratik açıdan
+- Sünnetin nakli hususunda sadece masumlara güvenebiliriz. Bize göre her ne kadar masumların yorumu da makbul olsa da (güvenilir olsa da) sadece onlar güvenilirdir düşüncesi yanlıştır.
+! Not: Buhârî'de Muhammed Bâkır ve Ca'fer-i Sâdık'tan azımsanmayacak derecede rivayet mevcuttur.
+| Şia'nın delili | Ehl-i Sünnet'in cevabı
+| Ayet: Allah Ehl-i beyti temiz kılmıştır | Ehl-i beytten maksat Hz. Peygamber'in hanımlarıdır; kabul edilse bile masumiyete delâlet etmez
+| Sekaleyn hadisi (bazı versiyonlarında Ehl-i beyt) | Meşhur rivayette Kur'an ve sünnet kastedilir; diğer versiyon hürmete lâyık olduğunu gösterir
+| Pratik: Sünnetin naklinde sadece masumlara güvenilir | Masumların yorumu makbuldür ama sadece onlar güvenilirdir düşüncesi yanlıştır
+* Şia'ya göre Ehl-i beyti temiz kılan ayet onların masumiyetinin delilidir; Ehl-i Sünnet'e göre ayetteki Ehl-i beyt Hz. Peygamber'in hanımlarıdır.
+* Sekaleyn hadisinin meşhur rivayetinde maksat Kur'an ve sünnettir; Ehl-i beyt geçen versiyon kabul edilse bile masumiyete değil hürmete delâlet eder.
+* Buhârî'de Muhammed Bâkır ve Ca'fer-i Sâdık'tan azımsanmayacak derecede rivayet vardır.
+
+## Kur'an ve Sünnet İlişkisi
+### 1. Tebyîn
+- Hazreti Peygamber Kur'an'ı tebyîn edebilir. İmamlar da bunu veraset yoluyla yapabilir.
+### 2. Tahsis ve Takyîd
+- Mütevâtir ve meşhur haber Kur'an'ı tahsis ve takyîd edebilir. Haber-i vâhide gelince:
+- a) Mütekaddimûna göre (Şeyh Müfîd ve Şerîf Murtazâ gibileri) ne amelde ne de ilimde (itikatta) amel edilmez. Tûsî ise şöyle demiştir: İlimde amel edilmez, amelî konularda ise amel edilir. Ancak şu var ki mütekaddimûna göre haber-i vâhid asla tahsis ve takyîd edemez.
+- b) Müteahhirûna göre (Allâme Hillî gibi) ise haber-i vâhid Kur'an'ı tahsis ve takyîd edebilir. Çünkü ikisinde de bir bakımdan zannîlik vardır. Çünkü âmmlık ve mutlaklık açısından düşünüldüğünde ikisinde de zannîlik vardır. Kur'an'ın sübutu kat'î, delâleti zannîdir; sünnetin ise sübutu zannî, delâleti kat'îdir.
+| | Kur'an | Sünnet (haber-i vâhid)
+| Sübut | Kat'î | Zannî
+| Delâlet | Zannî | Kat'î
+### 3. Tefvîz (Müstakil Hüküm Koyma)
+- Hazreti Peygamber müstakil hüküm koyabilir. Masumlara gelince bu konuda üç görüş vardır:
+1. Koyabilirler. Çünkü Hazreti Peygamber neyse masumlar da odur.
+2. "Bugün sizin dininizi tamamladım" ayeti mûcibince koyamaz.
+3. Normal şartlarda koyamazlar ama Hazreti Peygamber'den aldıkları gizli bilgiler olabilir, bunları sonradan açıklayabilirler.
+### 4. Nesih
+#### Peygamber
+- a) Şerîf Murtazâ'ya göre Hazreti Peygamber'den gelen meşhur ve mütevâtir haberler Kur'an'ı nesh edebilir. Ancak haber-i vâhid edemez.
+- b) Bu teoride mümkün olsa da pratikte bir örneği yoktur.
+#### Masumlar
+- Masumlara gelince bu konuda ihtilaf etmişlerdir. Hazreti Peygamber'in fonksiyonunu Masumlara yükleyenlere göre Masumlar Kur'an'ı nesh edebilir, ancak pratikte örneği yoktur diyenler olduğu gibi, Masumlar Kur'an'ı nesh edemez diyenler de vardır.
+: Velâyet-i fakih = İmamın yokluğunda onun yerine geçen idareci; Humeyni gibi.
+! Ek bilgi: Şia'ya göre imamet ve hilafet ayrı şeylerdir. İmamet hilafetin üstündür. Ebû Bekir, Ömer, Osman halifedir ancak imam değildir.
+* Tebyîn: Hz. Peygamber Kur'an'ı tebyîn eder; imamlar da veraset yoluyla yapabilir.
+* Mütevâtir ve meşhur haber Kur'an'ı tahsis ve takyîd edebilir; mütekaddimûna (Şeyh Müfîd, Şerîf Murtazâ) göre haber-i vâhid asla edemez, müteahhirûna (Allâme Hillî) göre edebilir.
+* Tûsî: Haber-i vâhidle ilimde (itikatta) amel edilmez, amelî konularda edilir.
+* Kur'an'ın sübutu kat'î, delâleti zannî; sünnetin sübutu zannî, delâleti kat'îdir.
+* Tefvîz: müstakil hüküm koyma; masumlar için üç görüş vardır (koyabilirler · koyamazlar · normalde koyamazlar ama gizli bilgileri sonradan açıklayabilirler).
+* Şerîf Murtazâ'ya göre meşhur ve mütevâtir haber Kur'an'ı nesh edebilir, haber-i vâhid edemez; pratikte örneği yoktur.
+* Velâyet-i fakih: İmamın yokluğunda onun yerine geçen idareci (Humeyni gibi). Şia'ya göre imamet hilafetin üstündür.
+
+## Şia'ya Göre Sünnet'in Kur'an Karşısındaki Fonksiyonu
+- Ehl-i Sünnet'te olduğu gibi Şiî gelenekte de Hz. Peygamber'in Kur'an'daki mücmel ifadeleri açıklama görevi bulunmaktadır.
+- Şiî âlimlere göre Kur'an-ı Kerim'in ifadeleri her zaman zâhiri üzerine alınmayıp, Sünnet ayetin genel ifadelerini tahsis, mutlak olanlarını takyîd edebilir.
+- Şiî anlayışta imamların müstakil hüküm koyma meselesi tartışmalı da olsa, pratikte imamların hükmün aslına zarar vermeyecek şekilde oldukça cüz'î konularda tahsis ve takyîd yapabileceklerini benimseyen Şiî âlimler vardır.
+: Tefvîz = İmamların müstakil hüküm koymasına "tefvîz" denir.
+- Şia'da, haber-i vâhidle nakledilen hadislerin Kur'an'ı nesh edemeyeceği konusunda ittifak olmasına rağmen, mütevâtir haberlerin Kur'an'ı nesh edip edemeyeceği tartışmalıdır.
+! Not: Şiî gelenekte Kur'an ve hadislerin anlaşılmasına dair çeşitli yaklaşımlar vardır. Bunlar içerisinde en meşhuru Usûlî ve Ahbârî ayrımıdır.
+* Şiî gelenekte de Hz. Peygamber'in Kur'an'daki mücmel ifadeleri açıklama görevi vardır; sünnet âmmı tahsis, mutlakı takyîd edebilir.
+* Bazı Şiî âlimlere göre imamlar hükmün aslına zarar vermeyecek cüz'î konularda tahsis ve takyîd yapabilir.
+* Şia'da haber-i vâhidin Kur'an'ı nesh edemeyeceğinde ittifak vardır; mütevâtir haberin nesh edip edemeyeceği tartışmalıdır.
+
+## Ahbârî ve Usûlî Ayrımı
+| Ahbârî | Usûlî
+| Şer'î deliller sadece Kur'an ve Sünnet'ten ibarettir | Bu iki delile icmâ ve aklı eklemişlerdir
+| Kur'an'ın anlaşılması için mutlaka Sünnet'e başvurulması gerekir; hiçbir ayet Masumların açıklaması olmadan anlaşılmaz | Özellikle ahkâm ayetlerinde hadislere müracaat edilebilir; böyle bir durum yoksa Kur'an'ın zâhirinden hüküm çıkarılabilir
+### Ahbârî
+- Ahbârîlere göre şer'î deliller sadece Kur'an ve Sünnet'ten ibarettir.
+- Kur'an'ın anlaşılması için mutlaka Sünnet'e başvurulması gerekir. Aynı zamanda hiçbir ayet Masumların açıklaması olmadan anlaşılamaz.
+### Usûlî
+- Usûlîler bu iki delile icmâ ve aklı eklemişlerdir.
+- Genel olarak Usûlîlere göre özellikle ahkâm ayetlerinde hadislere müracaat edilebilir. Böyle bir durum yoksa Kur'an'ın zâhirinden hüküm çıkarılabilir.
+* Ahbârîlere göre şer'î deliller sadece Kur'an ve Sünnet'tir; hiçbir ayet Masumların açıklaması olmadan anlaşılamaz.
+* Usûlîler Kur'an ve Sünnet'e icmâ ve aklı eklemiştir; hadis yoksa Kur'an'ın zâhirinden hüküm çıkarılabilir.
+
+## Şiî Hadis Tasnifi ve Kütüb-i Erbaa
+! Not: Şiî hadis tasnifinde dört ana derece vardır.
+: Sahih (Şiî tasnifte) = İmâmî âdil bir râvinin muttasıl bir senedle bütün tabakalarda kendi gibi bir râviden nakli ile masuma kadar ulaşan hadistir.
+- Hasen hadis
+: Muvassak = Akîdesi fâsit olmakla birlikte sika olduğu konusunda Şiî ulemasının hüküm verdiği kişilerin muttasıl bir senetle rivayet ettiği hadistir.
+- Zayıf hadis
+! Not: Bizdeki Kütüb-i Sitte'nin muâdili olarak "Kütüb-i Erbaa" adını verdikleri, kendilerinin oluşturduğu bir külliyat vardır:
+| Kütüb-i Erbaa | Müellifi
+| el-Kâfî | Küleynî
+| Men lâ yahduruhu'l-fakîh | Şeyh Sadûk (Kummî)
+| Tehzîbü'l-ahkâm | Tûsî
+| el-İstibsâr | Tûsî
+* Şiî hadis tasnifinde dört ana derece: sahih, hasen, muvassak, zayıf.
+* Şiî tasnifte sahih: İmâmî âdil râvinin muttasıl senedle, bütün tabakalarda kendi gibi bir râviden masuma kadar ulaşan hadisi.
+* Muvassak: Akîdesi fâsit olmakla birlikte Şiî ulemasınca sika sayılan kişilerin muttasıl senetle rivayet ettiği hadis.
+* Kütüb-i Erbaa: el-Kâfî (Küleynî), Men lâ yahduruhu'l-fakîh (Şeyh Sadûk / Kummî), Tehzîbü'l-ahkâm ve el-İstibsâr (Tûsî).
+
+## Sonuç (Sorulsa Kısaca Nasıl İfade Edebiliriz)
+- Şia'nın hadis anlayışında dikkatimizi çeken ilk husus, Sünnet için yapmış oldukları tanımdır. Onlara göre Sünnet: genel olarak Hz. Peygamber veya Masumlardan birinin sözü, fiili veya takrirleridir.
+- Bu tanımdan hareketle hadislere olan bakış açıları şöyledir: Hz. Ali taraftarlarının rivayet ettikleri hadisler hariç, sahâbîlerin büyük bir bölümünün rivayet ettiği hadisleri reddetme üslûbu hâkimdir.
+- Kabul ettikleri hadislerinde masum olduklarına inandıkları imamlar yoluyla gelmesi gerektiğini savunurlar.
+- Hadisler noktasında yapmış oldukları tasnifler de burada dikkat çekicidir (sahih, hasen, muvassak, zayıf).
+- Bir diğer husus da bizdeki Kütüb-i Sitte'nin muâdili olarak ortaya koydukları Kütüb-i Erbaa'dır.

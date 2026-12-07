@@ -1,0 +1,50 @@
+# Oryantalistlerin Hadis Anlayışı
+> Oryantalistlerin sünnet ve hadis, senetler, râviler ve sahâbenin adaleti ile hadis literatürü hakkındaki temel iddiaları; Goldziher, Schacht ve Juynboll.
+
+## Sünnet / Hadis Hakkındaki Temel İddiaları
+### 1. "Tradition" kavramı
+- Oryantalistler çalışmalarında "sünnet" veya "hadis" yerine kendi görüşlerini ve kültürlerini yansıtan **tradition** (gelenek) tabirini kullanmayı tercih etmektedirler.
+- Bu kavramı kullanmalarının sebebi, sünnet veya hadisin Hz. Peygamber ile ilişkisinin bulunmadığını göstermektir.
+### 2. Goldziher'e göre sünnet
+- Goldziher, sünnet kavramının Câhiliye döneminden itibaren kullanıldığını, bu dönemde ataların âdet ve geleneklerinin sünnet olarak görüldüğünü ifade etmektedir. Buna göre sünnet ilk İslâm cemaatinin fiilen yaşayan tatbikatı şeklinde tanımlanabilir. Sünnet kelimesi Hz. Peygamber ile değil ilk dönem Müslüman toplumuyla ilgilidir.
+* Oryantalistler "sünnet" veya "hadis" yerine "tradition" (gelenek) tabirini kullanır; amaç, sünnetin Hz. Peygamber ile ilişkisinin bulunmadığını göstermektir.
+* Goldziher'e göre sünnet kavramı Câhiliye'den beri kullanılır; sünnet ilk İslâm cemaatinin fiilen yaşayan tatbikatıdır ve Hz. Peygamber ile değil ilk dönem Müslüman toplumuyla ilgilidir.
+
+## Senetler Hakkındaki Temel İddiaları
+### 3. İsnadlar uydurulmuştur
+- Oryantalistlerin isnad hakkındaki kanaati: İsnadların büyük oranda uydurulduğu ve onlara güvenilemeyeceğidir.
+- Râviler hakkındaki biyografilerin Müslümanlar tarafından hazırlanması, isnad zincirinin güvenirliğini tespit etmeyi imkânsız kılmaktadır.
+- İsnadlar hadislerin en keyfî kısmıdır ve genellikle özensizce oluşturmuşlardır. Bu görüşün sahibi olan Schacht'a göre tüm isnadların müşterek râvi ile Hz. Peygamber arasındaki kısımların uydurma olduğu ve isnadların müşterek râvi ile müdevvinler arasındaki kısmının ise dikkatsiz bir şekilde düzenlendiği görüşündedir.
+: Müşterek râvi = Hadis usulündeki "medârü'l-hadîs" olan zata tekabül eder. Hem hadisin hem de kendisinden Peygamber'e doğru giden "müşterek râvi > sahâbî > Peygamber" isnadının sorumlusu yani icatçısı kabul edilen kişi anlamındadır.
+>> Hz. Peygamber
+>> Sahâbî
+>> Müşterek râvi (Schacht'a göre bu kısım uydurmadır)
+>> Müdevvinler (Schacht'a göre bu kısım dikkatsizce düzenlenmiştir)
+* Oryantalistlere göre isnadlar büyük oranda uydurulmuştur; râvi biyografilerinin Müslümanlarca hazırlanması isnadın güvenirliğini tespiti imkânsız kılar.
+* Schacht: İsnadların müşterek râvi ile Hz. Peygamber arasındaki kısmı uydurmadır; müşterek râvi ile müdevvinler arasındaki kısmı dikkatsizce düzenlenmiştir.
+* Müşterek râvi, hadis usulündeki medârü'l-hadîse tekabül eder; Schacht'a göre isnadın icatçısıdır.
+
+## Râviler ve Sahâbenin Adaleti Hakkındaki Temel İddiaları
+### 4. Hayalî râviler
+- Müslümanlar isnadları tamamlamak amacıyla râvi uydurmuşlardır. İsnadlarda yer alan birçok râvi gerçek değil hayalî kişilerdir.
+### 5. Sahâbenin adaleti
+- Sahâbenin adaletiyle ilgili görüşleri şöyledir: Sahâbe, Peygamber'in vefatından sonra Peygamber'i ruha uygun olduğu düşündükleri, Peygamber adına nakletmekte bir sakınca olmadığına inandıkları veya faydasına kâni oldukları bazı yararlı sözleri onun adına uydurmuşlardır.
+### 6. Nâfi' ve Zührî
+- Juynboll'a göre Nâfi'nin tarihî bir kişi olduğu tartışmalıdır.
+- Goldziher'e göre Zührî, Emevî yöneticilerinin emriyle uydurma hadisler yazan ve Emevî lehine hadis uyduran bir kimsedir.
+| Oryantalist | İddia
+| Goldziher | Sünnet ilk dönem Müslüman toplumunun yaşayan tatbikatıdır; Zührî Emevîler lehine hadis uydurmuştur
+| Schacht | İsnadların müşterek râvi ile Hz. Peygamber arasındaki kısmı uydurmadır
+| Juynboll | Nâfi'nin tarihî bir kişi olduğu tartışmalıdır
+* Oryantalistlere göre Müslümanlar isnadları tamamlamak için hayalî râviler uydurmuştur.
+* Oryantalistlere göre sahâbe, Peygamber'in vefatından sonra yararlı gördükleri sözleri onun adına uydurmuştur.
+* Juynboll: Nâfi'nin tarihî bir kişi olduğu tartışmalıdır. Goldziher: Zührî, Emevî yöneticilerinin emriyle uydurma hadisler yazmıştır.
+
+## Hadis Literatürü Hakkındaki Temel İddiaları
+### 7. Hadisler hicrî 2. asırda ortaya çıkarılmıştır
+- Oryantalistlere göre hadis kaynaklarında yer alan hadisler hicrî 2. asırda ortaya çıkarılmıştır, dolayısıyla onların Peygamber ile bir ilişkisi bulunmamaktadır.
+- Dolayısıyla hadis literatürünün, İslâm'ın ilk iki yüzyıldaki dinî, tarihî ve sosyal gelişiminin bir sonucu olarak mütâlaa edilmesi gerekmektedir.
+- Binlerce hadisten seçilmiş az sayıda hadis ihtiva etmeleri sebebiyle hadis kitaplarına güvenilemeyeceği de oryantalistlerin iddialarından biridir.
+- Oryantalistlerin temel hadis kaynaklarına yönelik eleştirilerinden biri, bu eserlerde yer alan hadislerin metin tenkitlerinin yapılmadığı iddiasıdır.
+* Oryantalistlere göre hadisler hicrî 2. asırda ortaya çıkarılmıştır; hadis literatürü ilk iki yüzyılın dinî, tarihî ve sosyal gelişiminin sonucudur.
+* Oryantalistlere göre binlerce hadisten seçilmiş az sayıda hadis ihtiva ettikleri için hadis kitaplarına güvenilemez ve bu eserlerde metin tenkidi yapılmamıştır.

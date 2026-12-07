@@ -1,0 +1,29 @@
+# Mu'tezile'nin Hadis Anlayışı
+> Mu'tezile'nin bilgi kaynakları, akaid ve fürûdaki tutumu, sünnet ve hadisi delil kabul edişi, âhâd haberlere bakışı ve metin tenkidine verdiği önem.
+
+## Mu'tezile'nin Sünnet ve Hadis Anlayışı
+### Sınavda sorulursa "Ben ne yazacağım" diyenler için sonuç
+- Mu'tezile, İslâm akaidini aklî yöntemlerle açıklayan ve savunan bir kelam okuludur.
+- Bilgi kaynakları: akıl, Kur'an, Sünnet ve icmâdır.
+- Akaid alanında aklı, ferî (amelî) alanda ise naklî delilleri esas almışlardır.
+- İnanç sistemi Allah'ın mutlak birliği (tevhid) ve mutlak adaleti (adl) üzerine kuruludur.
+- Bu mutlaklığa aykırı görünen ayet ve hadisler müteşâbih kabul edilerek, akıl ve muhkem naslar ışığında te'vil edilmiştir.
+- **Mu'tezile'de sünnet ve hadis delil olarak kabul edilir**; ancak özellikle itikadî konularda hadisin kesin bilgi ifade etmesi şarttır. Bu nedenle inanç esaslarının belirlenmesinde yalnızca mütevâtir hadisler delil sayılmıştır.
+- Âhâd haberler inanç esaslarını belirleyemez, fıkhî ve amelî konularda ise kabul edilir.
+- Bu konuda Mu'tezile içinde görüş ayrılığı olmakla birlikte, **mezhebin bütünü hadis ve sünneti inkâr etmez.**
+- Mu'tezile'nin hadis karşıtı olduğu iddiası, ön yargılı modern yorumlara dayanmakta, Mu'tezilî kaynaklarca doğrulanmamaktadır.
+- Hadis rivayet etmiş, hadis eserleri telif etmiş ve rivayetleri muteber kaynaklarda yer alan çok sayıda Mu'tezilî âlim vardır. Ancak hadisçilerin yoğun faaliyetleriyle kıyaslandığında, Mu'tezile'nin hadis rivayetindeki rolü zayıftır. Bu durum, hadislere karşı bir tavırdan değil, Mu'tezile'nin kelamı temel uğraş alanı olarak seçmesinden kaynaklanır. Kelamda sadece mütevâtir hadislerin kabul edilmesi, kelam eserlerinde hadis kullanımını sınırlamıştır.
+- Fıkıh, tefsir ve ahlak gibi alanlarda ise Mu'tezile'nin hadis kullanımı Ehl-i sünnet'ten farklı değildir.
+- Mu'tezile, hadisleri değerlendirirken metin tenkidine büyük önem vermiş; Kur'an'a, akla ve temel inanç esaslarına aykırı rivayetleri eleştirmiştir. Bu yöntem zayıf hadislerin ayıklanmasına katkı sağlamakla birlikte, sened tenkidinin ihmal edilmesi nedeniyle eleştirilmiştir.
+| Alan | Mu'tezile'nin tutumu
+| Bilgi kaynakları | Akıl, Kur'an, Sünnet ve icmâ
+| Akaid (itikadî konular) | Akıl esas; yalnızca mütevâtir hadisler delil
+| Fer'î (amelî) alan | Naklî deliller esas; âhâd haberler kabul edilir
+| Fıkıh, tefsir, ahlak | Hadis kullanımı Ehl-i sünnet'ten farklı değil
+| Hadis değerlendirmesi | Metin tenkidine büyük önem; sened tenkidi ihmal edildiği için eleştirilmiş
+* Mu'tezile, İslâm akaidini aklî yöntemlerle açıklayan ve savunan bir kelam okuludur; bilgi kaynakları akıl, Kur'an, Sünnet ve icmâdır.
+* Mu'tezile'nin inanç sistemi tevhid ve adl üzerine kuruludur; buna aykırı görünen naslar müteşâbih kabul edilip te'vil edilmiştir.
+* Mu'tezile'de sünnet ve hadis delildir; ancak inanç esaslarında yalnızca mütevâtir hadisler delil sayılır, âhâd haberler fıkhî ve amelî konularda kabul edilir.
+* Mezhebin bütünü hadis ve sünneti inkâr etmez; hadis karşıtı olduğu iddiası ön yargılı modern yorumlara dayanır.
+* Mu'tezile'nin hadis rivayetindeki rolünün zayıf olması, kelamı temel uğraş alanı seçmesinden kaynaklanır.
+* Mu'tezile metin tenkidine büyük önem vermiş, sened tenkidini ihmal ettiği için eleştirilmiştir.

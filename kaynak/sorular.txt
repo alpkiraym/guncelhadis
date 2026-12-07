@@ -1,0 +1,632 @@
+# El ile hazırlanmış sorular. Biçim:
+# ? <ünite no> | soru
+# + doğru cevap
+# - çeldirici (3 adet)
+# = açıklama
+# Bütün bilgiler ünite metinlerinden (01–10.txt) alınmıştır.
+
+# ---------- 1. ünite ----------
+? 1 | Sünnet inkârcılarının "Din kat'î olmalıdır, sünnet zannîdir" iddiasına göre Kur'an'ın yasakladığı zan, verilen cevapta neyle ilgilidir?
++ Kesin hakikat karşısındaki temelsiz kanaattir ve iman-tevhid alanıyla ilgilidir
+- Haber-i vâhidle amel etmekle ilgilidir
+- Ayetlerin birden fazla anlamından birini seçmekle ilgilidir
+- İki şahidin şahitliğiyle hüküm vermekle ilgilidir
+= Kur'an'ın yasakladığı zan, kesin hakikat karşısındaki temelsiz kanaattir ve iman-tevhid alanıyla ilgilidir; bu yüzden "sünnet zannî olduğu için Kur'an ona uymayı yasaklar" iddiası hatalıdır.
+
+? 1 | Kur'an'ın kat'îliği hakkında verilen cevapta hangi ayrım yapılmıştır?
++ Sübut bakımından kat'î olsa da delâlet bakımından her zaman kat'î değildir
+- Delâlet bakımından kat'î, sübut bakımından zannîdir
+- Hem sübut hem delâlet bakımından her zaman kat'îdir
+- Sadece mütevâtir ayetler kat'îdir
+= Kur'an sübut bakımından kat'î olsa da delâlet bakımından her zaman kat'î değildir; bazı ayetlerin birden fazla muhtemel anlamı vardır.
+
+? 1 | İmam Şâfiî'nin örneğinde kat'î olarak haram olan hangi fiil, zannî bir delille hukuken mübah hale gelebilir?
++ Adam öldürmek
+- İçki içmek
+- Faiz almak
+- Hırsızlık yapmak
+= İmam Şâfiî'nin örneğinde kat'î olarak haram olan adam öldürmek, Allah'ın kabul edilmesini emrettiği zannî bir delille (iki şahidin şahitliği) hukuken mübah hale gelebilir.
+
+? 1 | En'âm 38'deki "Kitapta hiçbir şeyi eksik bırakmadık" ayetine dayanan iddiaya verilen cevaplardan biri hangisidir?
++ Buradaki maksat Kur'an'da her şeyin değil, genel ilkelerin ve temel prensiplerin bulunduğudur
+- Ayet sadece ibadetlerle ilgilidir
+- Ayet mensuhtur
+- Ayetteki "kitap" Tevrat'tır
+= Cevapta, buradaki maksadın Kur'an'da her şeyin değil, esasen genel ilkelerin ve temel prensiplerin bulunduğu; ayrıca kitaptan levh-i mahfûzun da anlaşılabileceği söylenmiştir.
+
+? 1 | "Tek bir vahiy vardır, o da Kur'an vahyidir" iddiasına cevap olarak hangi olay delil gösterilmiştir?
++ Hz. Peygamber'in hanımına gizlice söylediği sözün başkasına bildirilmesinin Allah tarafından ona haber verilmesi
+- Kıblenin değiştirilmesi
+- İfk hadisesi
+- Mi'rac hadisesi
+= Allah'ın, hanımının söylediği sözü Hz. Peygamber'e haber vermesi ve bu sözün ne olduğunun Kur'an'da yer almaması, Kur'an dışı bir vahiy aldığını ispat eder.
+
+? 1 | Hadis yazımı yasağı iddiasına verilen cevaba göre yasak neyi gösterir?
++ Kur'an'la karışma endişesine ve dönemin sözlü kültürüne bağlı geçici bir tedbir olduğunu
+- Sünnetin dinde delil olmadığını
+- Hadislerin sadece ezberlenmesi gerektiğini
+- Yazılan hadislerin imha edilmesi gerektiğini
+= Yazmaya izin veren ve fiilen yazıldığını gösteren rivayetler daha güçlü ve daha fazladır; bu da yasağın mutlak olmadığını, Kur'an'la karışma endişesine ve dönemin sözlü kültürüne bağlı geçici bir tedbir olduğunu gösterir.
+
+? 1 | Hz. Peygamber'in "Yaz…" buyurarak sünnetin yazılmasının meşruiyetini gösterdiği sahâbî kimdir?
++ Abdullah b. Amr
+- Ebû Hüreyre
+- Abdullah b. Mes'ûd
+- Enes b. Mâlik
+= Hz. Peygamber'in Abdullah b. Amr'a "Yaz…" buyurması, sünnetin yazıldığını ve naklinin meşruiyetini açıkça ortaya koyar.
+
+? 1 | Zikrin korunmasını bildiren ayete dayanan iddiaya verilen cevaplardan hangisi aklî bir tutarsızlığa işaret eder?
++ Mübeyyenin korunup mübeyyinin korunmadığını söylemek
+- Sahâbenin Kur'an'ı ezberlemiş olması
+- Kur'an'ın yazılı olması
+- Ayetin Mekke'de inmiş olması
+= Kur'an'da mücmel ayetler vardır ve bunların tebyini sünnete bırakılmıştır; mübeyyenin korunup mübeyyinin korunmadığını söylemek aklen tutarsızdır.
+
+? 1 | "Size gelen bir hadis Kur'an'a uyuyorsa bendendir, aykırıysa benden değildir" rivayeti hakkında verilen hüküm nedir?
++ Bâtıldır, sahih değildir
+- Sahihtir ama mensuhtur
+- Hasendir
+- Mütevâtirdir
+= Bu rivayete dayanılarak Kur'an'da bulunmayan hüküm koyan hadislerin reddedilmesi istenir; cevap: Hadis bâtıldır, sahih değildir.
+
+# ---------- 2. ünite ----------
+? 2 | "Sahâbenin tamamının âdil kabulü muhakkiklerin değil cumhurun görüşüdür" eleştirisine verilen cevapta bu görüşü kabul edenler arasında hangisi sayılmamıştır?
++ Mu'tezile kelamcıları
+- 4 mezhep imamı
+- Buhârî ve Müslim
+- Selefin tamamı ve halefin çoğu
+= Cevapta bunu 4 mezhep imamının, Buhârî–Müslim'in, Ehl-i sünnetin neredeyse tamamının, selefin tamamının ve halefin çoğunun kabul ettiği söylenir.
+
+? 2 | Sahâbenin adaleti anlayışı neye dayanır?
++ Tek başına âlimlerin kanaatine değil, Kur'an ve sünnete
+- Sadece hadisçilerin icmâına
+- Tarih kitaplarındaki biyografilere
+- Akla ve kıyasa
+= Sahâbenin adaleti anlayışı, tek başına âlimlerin kanaatine dayanmayıp Kur'an ve sünnete dayanmaktadır.
+
+? 2 | "Kur'an'da sahâbenin yerildiği görülüyor" eleştirisine verilen cevaba göre Kur'an'da eleştirilenler kimlerdir?
++ Münafıklar
+- Mürtedler
+- Bedevîler
+- Ehl-i kitap
+= Kur'an'da eleştirilenler sahâbe değil, münafıklardır; hiçbir hadis veya siyer âlimi münafıkları sahâbî kabul etmemiştir.
+
+? 2 | Hadis âlimlerinin büyük çoğunluğuna göre kıyamet günü havz başından kovulacak kimseler kimlerdir?
++ Peygamber'in vefatından sonra dinden dönen mürtedler
+- Büyük günah işleyen sahâbîler
+- Münafıkların çocukları
+- Bid'at ehli tâbiîn
+= Hadis âlimlerinin büyük çoğunluğuna göre havz başından kovulacak kimseler, Peygamber'in vefatından sonra dinden dönen mürtedlerdir.
+
+? 2 | İslâm âlimlerinin büyük çoğunluğuna göre fâsıklık vasfını ortadan kaldırıp adaleti yeniden tesis eden nedir?
++ Tevbe
+- Hadis rivayet etmek
+- Cihada katılmak
+- Hz. Peygamber'i görmek
+= İslâm âlimlerinin büyük çoğunluğuna göre tevbe, fâsıklık vasfını ortadan kaldırır ve adaleti yeniden tesis eder.
+
+? 2 | Rivayetlerde sahâbe hakkında geçen "kezebe" ifadesi çoğu zaman ne anlamdadır?
++ Yanıldı, hata etti
+- Bilerek yalan söyledi
+- Küfre düştü
+- Rivayeti terk etti
+= Rivayetlerde geçen "kezebe" ifadeleri çoğu zaman ahlâkî bir yalan isnadı değil, "yanıldı, hata etti" anlamındadır.
+
+? 2 | Ehl-i sünnetin sahâbe için kabul ettiği adalet anlayışı aşağıdakilerden hangisi anlamına gelmez?
++ Masumiyet
+- Bilerek yalan uydurmama
+- Günahta ısrar etmeme
+- Hz. Peygamber'e yalan isnat etmeme
+= Ehl-i sünnetin adalet anlayışı masumiyet anlamına gelmez; sahâbe hata yapabilir, unutabilir, ictihatlarında yanılabilir.
+
+? 2 | Sahâbenin adaletinden kasıt aşağıdakilerden hangisidir?
++ Hz. Peygamber adına bilerek yalan söylememeleri ve günahlarında ısrar etmemeleri
+- Hiçbir şekilde günah işlememeleri
+- Hepsinin ilim ve cihadda eşit derecede olmaları
+- İctihatlarında hiç yanılmamaları
+= Sahâbenin adaletinden kasıt, hiçbir şekilde günah işlememeleri değil; Hz. Peygamber adına bilerek yalan söylememeleri, yalancılıktan kaçınmaları ve büyük günah işleseler bile tevbe edip ısrar etmemeleridir.
+
+# ---------- 3. ünite ----------
+? 3 | "Ebû Hüreyre diye biri yoktur" iddiasına cevap olarak künyesiyle meşhur olup asıl ismi geri planda kalmış hangi sahâbîler örnek verilmiştir?
++ Ebû Ubeyde ve Ebü'd-Derdâ
+- Ebû Bekir ve Ebû Zer
+- Ebû Eyyûb ve Ebû Talha
+- Ebû Mûsâ ve Ebû Saîd
+= İslâm tarihinde künyesiyle meşhur olmuş, asıl ismi geri planda kalmış Ebû Ubeyde, Ebü'd-Derdâ gibi pek çok ünlü sahâbî vardır.
+
+? 3 | Ebû Hüreyre nerede ve kimin aracılığıyla Müslüman olmuştur?
++ Yemen'de, Tufeyl b. Amr aracılığıyla
+- Medine'de, Mus'ab b. Umeyr aracılığıyla
+- Mekke'de, Ebû Bekir aracılığıyla
+- Hayber'de, Hz. Peygamber'in elinde
+= Ebû Hüreyre, Peygamber'in yanına gelmeden yıllar önce Yemen'de Tufeyl b. Amr aracılığıyla Müslüman olmuştur; Medine'ye Hayber fethi sırasında gelmiştir.
+
+? 3 | Hz. Ömer'in Ebû Hüreyre'ye kamçıyla vurduğu rivayetini ortaya atan kimdir?
++ Mu'tezile mensubu Ebû Ca'fer el-İskâfî
+- Şiî âlim Şerîf Murtazâ
+- Oryantalist Goldziher
+- Ahmed Emin
+= Hz. Ömer'in Ebû Hüreyre'ye vurduğuna dair rivayet, Mu'tezile mensubu Ebû Ca'fer el-İskâfî tarafından ortaya atılmıştır ve güvenilir değildir.
+
+? 3 | Hz. Ömer'in sahâbeyi çok hadis rivayet etmekten sakındırmasının sebebi nedir?
++ İnsanların hadislere dayanıp Kur'an'ı ve ameli ihmal etmelerinden endişe duyması
+- Sahâbeyi yalancılıkla suçlaması
+- Hadislerin yazılmasını yasaklaması
+- Sadece Ebû Hüreyre'ye güvenmemesi
+= Hz. Ömer sadece Ebû Hüreyre'yi değil, diğer sahâbeyi de sakındırmıştır; sebebi onları yalancılıkla suçlamak değil, insanların hadislere dayanıp Kur'an'ı ve ameli ihmal etmelerinden endişe duymasıdır.
+
+? 3 | Ebû Hüreyre'ye nispet edilen 5374 hadis, tekrarlar çıkarıldığında kaça düşer?
++ 1579
+- 2210
+- 974
+- 3500
+= 5374 sayısı mükerrer hadislerle birliktedir; tekrarlar çıkarıldığında bu sayı 1579'a düşer.
+
+? 3 | Ebû Hüreyre'nin kısa sürede çok hadis rivayet etmesine verilen cevaplardan biri hangisidir?
++ Muhacirler ticaretle, Ensar ziraatle uğraşırken o sürekli Peygamber'in yanında bulunmuştur
+- Hadislerin çoğunu ehl-i kitaptan öğrenmiştir
+- Peygamber'den sonra uzun süre yazı yazmıştır
+- Dört halifeden daha uzun süre Peygamber'le beraber olmuştur
+= Muhacirler ticaretle, Ensar ziraatle uğraşırken o, karın tokluğuna sürekli Peygamber'in yanında bulunmuş, diğerlerinin duymadığı sözleri işitmiştir.
+
+? 3 | Ebû Hüreyre bizzat duymadığı hadisleri kimlerden öğrenip nakletmiştir?
++ Hz. Ömer, Hz. Ebûbekir, Übey b. Ka'b gibi önde gelen sahâbîlerden
+- Ka'bü'l-Ahbâr gibi ehl-i kitaptan
+- Tâbiîn âlimlerinden
+- Yemenli râvilerden
+= Ebû Hüreyre de bizzat Hz. Peygamber'den duymadıklarını Hz. Ömer, Hz. Ebûbekir, Übey b. Ka'b gibi önde gelen sahâbîlerden öğrenip nakletmiştir.
+
+? 3 | Ebû Hüreyre Bahreyn'den döndüğünde 20.000 dirhemin kaynağını nasıl açıklamıştır?
++ Ticaretten, atlarının üremesinden ve maaş birikiminden
+- Ganimetten ve hediyelerden
+- Miras ve mehirden
+- Zekât gelirlerinden
+= Ebû Hüreyre bu paranın ticaretten, atlarının üremesinden ve maaş birikiminden olduğunu açıklamıştır; Hz. Ömer onu suçsuz bulup tekrar valilik teklif etmiştir.
+
+? 3 | Ebû Hüreyre'ye atılan iftiraların temelinde ne yatmaktadır?
++ Çok hadis rivayet ederek Sünnet'in büyük bir kısmını taşıması
+- Hz. Ali ile arasındaki siyasî ihtilaf
+- Bahreyn valiliğindeki zenginliği
+- Künyesinin bilinmemesi
+= Ebû Hüreyre'ye atılan iftiraların temelinde onun çok hadis rivayet etmesi ve bu yolla Sünnet'in büyük bir kısmını taşıması yatar; hadis karşıtları onu itibarsızlaştırarak Sünnet'i devre dışı bırakmayı hedefler.
+
+# ---------- 4. ünite ----------
+? 4 | Selefî düşüncenin temelinde hangi ayrışma yatmaktadır?
++ Ehl-i eser ile Ehl-i rey ayrışması
+- Usûlî ile Ahbârî ayrışması
+- Mütekaddim ile müteahhir ayrışması
+- Ehl-i sünnet ile Şia ayrışması
+= Selefî düşüncenin temelinde "Ehl-i eser ile Ehl-i rey" ayrışması yatmaktadır.
+
+? 4 | Selefî metodolojide zayıf hadis, aşağıdakilerden hangisinden üstün tutulur?
++ İnsanların şahsî görüşü olan kıyastan (rey)
+- Mütevâtir hadisten
+- Kur'an'ın zâhirinden
+- Sahâbe kavlinden
+= Selefî metodolojide zayıf hadis dahi, insanların şahsî görüşü olan kıyastan (rey) üstün tutulur.
+
+? 4 | Selefîlerin âhâd haberlere bakışı hangisidir?
++ Âhâd haberler de kesin bilgi ifade eder
+- Âhâd haberler sadece fezâilde kullanılır
+- Âhâd haberler akaidde delil olamaz
+- Âhâd haberler sadece amelî konularda kabul edilir
+= Selefî metodolojide sadece mütevâtir haberlerin değil, âhâd haberlerin de kesin bilgi ifade ettiği anlayışı hâkimdir; bu, akaid konularında âhâd hadis kullanılmasına kapı aralamıştır.
+
+? 4 | Selefî düşünceyi diğer İslâm mezheplerinden ayıran en belirgin özelliklerden biri nedir?
++ Sünneti hiyerarşik olarak Kur'an ile eşit kategoride "nas" başlığı altında birleştirmeleri
+- Sünneti tamamen reddetmeleri
+- Sadece mütevâtir hadisi kabul etmeleri
+- Sünneti icmâdan sonra saymaları
+= Selefî düşünceyi ayıran en belirgin özelliklerden biri, sünneti Kur'an ile eşit kategoride "nas" başlığı altında birleştirmeleridir; buna göre sünnet Kur'an'ın âmmını tahsis, mutlakını takyid edebilir.
+
+? 4 | Selef imamlarına göre Kur'an ile sünnet arasındaki tek fark nedir?
++ Kur'an'ın vahy-i metlüv, sünnetin gayr-i metlüv olması
+- Kur'an'ın yazılı, sünnetin sözlü olması
+- Kur'an'ın kat'î, sünnetin zannî olması
+- Kur'an'ın Arapça, sünnetin manâ ile rivayet edilmesi
+= Selef imamlarına göre sünnet bütünüyle tıpkı Kur'an gibi vahiyle nazil olmuştur; aradaki tek fark Kur'an'ın metlüv, sünnetin gayr-i metlüv olmasıdır.
+
+? 4 | Selefîler el, yüz, inmek gibi haberî sıfatlar hakkında ne düşünür?
++ Te'vil edilmez; manası Allah'a havale edilir ve zâhiri kabul edilir
+- Mecaz olarak te'vil edilir
+- Bu sıfatları bildiren hadisler reddedilir
+- Akıl ve muhkem naslar ışığında yorumlanır
+= Selefîler naslarda geçen haberî sıfatların te'viline karşı çıkar; manalarının Allah'a havale edilmesi ve zâhirinin kabulü esastır.
+
+? 4 | Selefî hadis anlayışında müteahhir dönemin model kurucuları kimlerdir?
++ İbn Hazm ve İbn Teymiyye
+- Ahmed b. Hanbel ve Mâlik
+- Muhammed b. Abdülvehhâb ve Elbânî
+- Buhârî ve Müslim
+= Mütekaddim dönem Ahmed b. Hanbel; müteahhir dönem İbn Hazm ve İbn Teymiyye; son dönem Muhammed b. Abdülvehhâb ve Nâsırüddîn el-Elbânî'dir.
+
+? 4 | Selefî hadis anlayışına yöneltilen eleştiri hangisidir?
++ Dinamiklik ve sürekliliği öldürür; selef uleması daha çok senet tenkidiyle uğraşıp metni ihmal etmiştir
+- Hadisleri tamamen reddeder
+- Sadece akla dayanır
+- Metin tenkidine aşırı önem verip seneti ihmal etmiştir
+= Selefî hadis anlayışı dinamiklik ve sürekliliği öldürür; halbuki zaman geçtikçe yeni hükümler ortaya çıkıyor. Ayrıca selef uleması daha çok senet tenkidiyle uğraşmış, metni ihmal etmiştir.
+
+? 4 | Elbânî'ye göre Allah'tan başkasına yemin etmenin şirke düşürmesindeki "şirk" nedir?
++ Amelî şirktir, itikâdî değil
+- İtikâdî şirktir
+- Şirk-i hafîdir
+- Küfr-i inâdîdir
+= Elbânî'ye göre burada şirkten kasıt amelî şirktir, itikâdî değil.
+
+? 4 | Elbânî "Ümmetin ihtilafı rahmettir" rivayeti hakkında ne söyler?
++ Senet itibariyle zayıftır; ihtilaf rahmet olsaydı ittifak gazap olurdu
+- Sahihtir ve ictihad farklılıklarını kasteder
+- Hasendir ama mensuhtur
+- Ahmed b. Hanbel'in sözüdür
+= Elbânî'ye göre senet itibariyle hadis zayıftır; ihtilaf rahmet olsaydı ittifak gazap olmuş olurdu.
+
+? 4 | Elbânî ve İbn Teymiyye, Hz. Ömer'in Abbas b. Abdülmuttalib ile tevessülünü nasıl yorumlar?
++ Zat ile değil, dua nitelikli bir tevessüldür
+- Zat ile tevessüldür ve caizdir
+- Hadis uydurmadır
+- Sadece Hz. Ömer'e özgü bir uygulamadır
+= Hadis sahihtir; Elbânî ve İbn Teymiyye dua ve şefaat terkiplerini takdir ederek "Peygamberimizin amcasının duasıyla" anlamında olduğunu, dolayısıyla zat ile değil dua nitelikli bir tevessül olduğunu söylerler.
+
+# ---------- 5. ünite ----------
+? 5 | Mu'tezile'nin bilgi kaynakları nelerdir?
++ Akıl, Kur'an, Sünnet ve icmâ
+- Kur'an, Sünnet, icmâ ve kıyas
+- Sadece akıl ve Kur'an
+- Kur'an, masum imamların sözleri ve akıl
+= Mu'tezile'nin bilgi kaynakları akıl, Kur'an, Sünnet ve icmâdır.
+
+? 5 | Mu'tezile'nin inanç sistemi hangi iki esas üzerine kuruludur?
++ Tevhid ve adl
+- İmamet ve ismet
+- Kader ve kaza
+- Nübüvvet ve meâd
+= Mu'tezile'nin inanç sistemi Allah'ın mutlak birliği (tevhid) ve mutlak adaleti (adl) üzerine kuruludur.
+
+? 5 | Mu'tezile'ye göre inanç esaslarının belirlenmesinde hangi hadisler delil sayılır?
++ Yalnızca mütevâtir hadisler
+- Sahih ve hasen hadisler
+- Bütün âhâd haberler
+- Sadece Buhârî ve Müslim'deki hadisler
+= Mu'tezile'de itikadî konularda hadisin kesin bilgi ifade etmesi şarttır; bu nedenle inanç esaslarının belirlenmesinde yalnızca mütevâtir hadisler delil sayılmıştır.
+
+? 5 | Mu'tezile'nin hadis rivayetindeki rolünün zayıf olmasının sebebi nedir?
++ Kelamı temel uğraş alanı olarak seçmesi
+- Hadislere karşı düşmanca tavrı
+- Hadisçiler tarafından dışlanması
+- Sünneti delil kabul etmemesi
+= Mu'tezile'nin hadis rivayetindeki rolünün zayıf olması hadislere karşı bir tavırdan değil, kelamı temel uğraş alanı olarak seçmesinden kaynaklanır.
+
+? 5 | Mu'tezile'nin hadis değerlendirme yöntemi neden eleştirilmiştir?
++ Sened tenkidini ihmal ettiği için
+- Metin tenkidini ihmal ettiği için
+- Zayıf hadisleri kabul ettiği için
+- Âhâd haberleri akaidde kullandığı için
+= Mu'tezile metin tenkidine büyük önem vermiş; bu yöntem zayıf hadislerin ayıklanmasına katkı sağlamakla birlikte sened tenkidinin ihmal edilmesi nedeniyle eleştirilmiştir.
+
+? 5 | Fıkıh, tefsir ve ahlak alanlarında Mu'tezile'nin hadis kullanımı için ne söylenebilir?
++ Ehl-i sünnet'ten farklı değildir
+- Hiç hadis kullanmamışlardır
+- Sadece mütevâtir hadis kullanmışlardır
+- Şiî kaynaklara dayanmışlardır
+= Fıkıh, tefsir ve ahlak gibi alanlarda Mu'tezile'nin hadis kullanımı Ehl-i sünnet'ten farklı değildir.
+
+# ---------- 6. ünite ----------
+? 6 | Şia'da "masum" ifadesiyle kaç kişi anlaşılır?
++ 14
+- 12
+- 11
+- 7
+= Şia'da masum ifadesiyle Hz. Peygamber, kızı Fâtıma, damadı Hz. Ali ve bu ikisinin soyundan gelen 11 imam olmak üzere 14 kişi anlaşılır (çârdeh ma'sûm-i pâk).
+
+? 6 | Şia'nın sünnet tanımında Ehl-i Sünnet bakış açısına göre en ayırıcı vasıf nedir?
++ Hz. Peygamber'in yanı sıra masum imamların söz, fiil ve takrirlerinin bulunması
+- Sahâbe sözlerinin tanıma dahil edilmesi
+- Sadece Hz. Peygamber'in sözlerinin sayılması
+- Takrirlerin tanımda yer almaması
+= Bu tanımda, Hz. Peygamber'in yanı sıra masum imamların söz, fiil ve takrirlerinin bulunması Ehl-i Sünnet bakış açısı düşünüldüğünde en ayırıcı vasıftır; ayrıca sahâbe söz ve uygulamaları tanımda yer almaz.
+
+? 6 | Ehl-i Sünnet'e göre Sekaleyn hadisinin meşhur rivayetinde maksat nedir?
++ Kur'an ve sünnet
+- Kur'an ve Ehl-i beyt
+- Hz. Ali ve Hz. Fâtıma
+- Kur'an ve icmâ
+= Ehl-i Sünnet'e göre hadisin meşhur rivayetinde ifade Sekaleyn'dir ve bundan maksat Kur'an ve sünnettir; Ehl-i beyt geçen versiyon kabul edilse bile masumiyete değil hürmete delâlet eder.
+
+? 6 | Şia'da mütekaddimûna göre haber-i vâhid Kur'an'ı tahsis ve takyîd edebilir mi?
++ Asla edemez
+- Edebilir
+- Sadece amelî konularda edebilir
+- Sadece imamdan gelirse edebilir
+= Mütekaddimûna (Şeyh Müfîd, Şerîf Murtazâ gibi) göre haber-i vâhid asla tahsis ve takyîd edemez; müteahhirûna (Allâme Hillî gibi) göre ise edebilir.
+
+? 6 | Müteahhir Şiî âlimlere göre Kur'an ile sünnetin (haber-i vâhid) sübut ve delâlet durumu hangisidir?
++ Kur'an'ın sübutu kat'î delâleti zannî; sünnetin sübutu zannî delâleti kat'î
+- İkisinin de sübutu ve delâleti kat'î
+- Kur'an'ın sübutu zannî delâleti kat'î; sünnetin sübutu kat'î delâleti zannî
+- İkisinin de sübutu ve delâleti zannî
+= Müteahhirûna göre ikisinde de bir bakımdan zannîlik vardır: Kur'an'ın sübutu kat'î, delâleti zannîdir; sünnetin ise sübutu zannî, delâleti kat'îdir.
+
+? 6 | İmamların müstakil hüküm koymasına ne ad verilir?
++ Tefvîz
+- Tebyîn
+- Takiyye
+- Velâyet
+= İmamların müstakil hüküm koymasına "tefvîz" denir; masumların bunu yapıp yapamayacağı konusunda üç görüş vardır.
+
+? 6 | Ahbârîlere göre şer'î deliller nelerdir?
++ Sadece Kur'an ve Sünnet
+- Kur'an, Sünnet, icmâ ve akıl
+- Kur'an, Sünnet ve kıyas
+- Sadece masum imamların sözleri
+= Ahbârîlere göre şer'î deliller sadece Kur'an ve Sünnet'ten ibarettir; Usûlîler bu iki delile icmâ ve aklı eklemiştir.
+
+? 6 | Şiî hadis tasnifinde akîdesi fâsit olmakla birlikte Şiî ulemasınca sika sayılan kişilerin muttasıl senetle rivayet ettiği hadise ne denir?
++ Muvassak
+- Hasen
+- Sahih
+- Zayıf
+= Muvassak, akîdesi fâsit olmakla birlikte sika olduğu konusunda Şiî ulemasının hüküm verdiği kişilerin muttasıl bir senetle rivayet ettiği hadistir.
+
+? 6 | Aşağıdakilerden hangisi Kütüb-i Erbaa'dan biri değildir?
++ el-Müstedrek
+- el-Kâfî
+- Men lâ yahduruhu'l-fakîh
+- el-İstibsâr
+= Kütüb-i Erbaa: el-Kâfî (Küleynî), Men lâ yahduruhu'l-fakîh (Şeyh Sadûk), Tehzîbü'l-ahkâm ve el-İstibsâr (Tûsî).
+
+? 6 | Şia'ya göre imamet ile hilafet ilişkisi nasıldır?
++ Ayrı şeylerdir ve imamet hilafetin üstündür
+- Aynı şeydir
+- Hilafet imametin üstündür
+- İmamet sadece Hz. Ali'ye mahsustur
+= Şia'ya göre imamet ve hilafet ayrı şeylerdir; imamet hilafetin üstündür. Ebû Bekir, Ömer, Osman halifedir ancak imam değildir.
+
+# ---------- 7. ünite ----------
+? 7 | Oryantalistlerin "sünnet" veya "hadis" yerine "tradition" (gelenek) tabirini kullanmalarının sebebi nedir?
++ Sünnet veya hadisin Hz. Peygamber ile ilişkisinin bulunmadığını göstermek
+- Batılı okuyucuya terimi kolaylaştırmak
+- Hadis ile sünneti birbirinden ayırmak
+- Hıristiyan geleneğiyle benzerlik kurmak
+= Bu kavramı kullanmalarının sebebi, sünnet veya hadisin Hz. Peygamber ile ilişkisinin bulunmadığını göstermektir.
+
+? 7 | Goldziher'e göre sünnet nasıl tanımlanabilir?
++ İlk İslâm cemaatinin fiilen yaşayan tatbikatı
+- Hz. Peygamber'in söz, fiil ve takrirleri
+- Masum imamların sözleri
+- Kur'an'ın tefsiri
+= Goldziher'e göre sünnet kavramı Câhiliye'den beri kullanılmıştır; sünnet ilk İslâm cemaatinin fiilen yaşayan tatbikatıdır ve Hz. Peygamber ile değil ilk dönem Müslüman toplumuyla ilgilidir.
+
+? 7 | Schacht'a göre isnadların hangi kısmı uydurmadır?
++ Müşterek râvi ile Hz. Peygamber arasındaki kısım
+- Müşterek râvi ile müdevvinler arasındaki kısım
+- Sadece sahâbî halkası
+- İsnadın tamamı ve metin
+= Schacht'a göre tüm isnadların müşterek râvi ile Hz. Peygamber arasındaki kısımları uydurmadır; müşterek râvi ile müdevvinler arasındaki kısım ise dikkatsizce düzenlenmiştir.
+
+? 7 | "Müşterek râvi" hadis usulündeki hangi kavrama tekabül eder?
++ Medârü'l-hadîs
+- Müdellis
+- Muhadram
+- Müdevvin
+= Müşterek râvi, hadis usulündeki "medârü'l-hadîs" olan zata tekabül eder.
+
+? 7 | Juynboll'a göre tarihî bir kişi olduğu tartışmalı olan râvi kimdir?
++ Nâfi'
+- Zührî
+- Ebû Hüreyre
+- İkrime
+= Juynboll'a göre Nâfi'nin tarihî bir kişi olduğu tartışmalıdır; Goldziher ise Zührî'yi Emevîler lehine hadis uyduran biri olarak görür.
+
+? 7 | Oryantalistlere göre hadis kaynaklarındaki hadisler ne zaman ortaya çıkarılmıştır?
++ Hicrî 2. asırda
+- Hicrî 1. asrın başında
+- Hicrî 4. asırda
+- Hz. Peygamber döneminde
+= Oryantalistlere göre hadis kaynaklarında yer alan hadisler hicrî 2. asırda ortaya çıkarılmıştır, dolayısıyla Peygamber ile bir ilişkisi bulunmamaktadır.
+
+? 7 | Oryantalistlerin temel hadis kaynaklarına yönelik eleştirilerinden biri hangisidir?
++ Bu eserlerdeki hadislerin metin tenkidinin yapılmadığı
+- Bu eserlerin hiç isnad içermediği
+- Bu eserlerin Şiî râvilere dayandığı
+- Bu eserlerin sadece fıkıh konularını içerdiği
+= Oryantalistlerin temel hadis kaynaklarına yönelik eleştirilerinden biri, bu eserlerdeki hadislerin metin tenkitlerinin yapılmadığı iddiasıdır.
+
+# ---------- 8. ünite ----------
+? 8 | Kur'âniyyûn akımının kurucusu kimdir?
++ Abdullah Çekrâlevî
+- Sir Seyyid Ahmed Han
+- Tevfik Sıdkî
+- Reşad Halife
+= Ekolün kurucusu Abdullah Çekrâlevî'dir; başlangıçta Ehl-i Hadis iken daha sonra şiddetli bir hadis inkârcısı olmuştur.
+
+? 8 | Abdullah Çekrâlevî 1902'de Pencap Lahor'da hangi cemaati kurmuştur?
++ Ehlü'z-Zikr ve'l-Kur'ân
+- Ehl-i Hadis
+- Merkez-i Millet
+- Aligarh Cemiyeti
+= Çekrâlevî 1902'de Pencap Lahor'da "Ehlü'z-Zikr ve'l-Kur'ân" adında bir cemaat kurarak Ehl-i Kur'an düşüncesini kurumsallaştırmıştır.
+
+? 8 | Ehl-i Kur'an'a göre Peygamber'in tek görevi nedir?
++ Kur'an vahyini insanlara iletmek ve tebliğ etmek
+- Kur'an'ı tebyîn etmek
+- Kur'an dışında hüküm koymak
+- Devlet başkanlığı yapmak
+= Ehl-i Kur'an'a göre Peygamber'in tek görevi Kur'an vahyini insanlara iletmek ve tebliğ etmektir; bunun ötesinde sünnetin bağlayıcılığı yoktur.
+
+? 8 | Ehl-i Kur'an'ın hadislere bakışıyla özdeşleşen slogan hangisidir?
++ "Kur'an bize yeter"
+- "Hüküm yalnızca Allah'ındır"
+- "Sünnet vahiydir"
+- "Akıl ilk delildir"
+= Ekolün bazı temsilcileri sınırlı sayıda (10) hadisin Peygamber'e dayanabileceğini kabul ederken çoğunluk hadis külliyatını toptan reddeder; bu yaklaşım "Kur'an bize yeter" sloganıyla özdeşleşmiştir.
+
+? 8 | Dönemler listesinde "Nâsırü's-sünne" olarak anılan kimdir?
++ İmam Şâfiî
+- Ahmed b. Hanbel
+- İmrân b. Husayn
+- Mutarrif eş-Şıhhîr
+= Dönemler listesinde İmam Şâfiî (h. 204) "Nâsırü's-sünne" olarak anılır.
+
+? 8 | Hadis inkârını etkileyen faktörler arasında hangisi sayılmamıştır?
++ Şiî imamların görüşleri
+- Yenilmişlik psikolojisi
+- Misyoner ve şarkiyatçıların etkisi
+- Batı'daki pozitivizm ve natüralizm
+= Hadis inkârını etkileyen faktörler: yenilmişlik psikolojisi, misyoner, münazaracı ve eğitim-siyaset adamı şarkiyatçılar ile Batı'daki pozitivizm ve natüralizm.
+
+? 8 | Kur'âniyyûn'a göre Resûl'e itaat ile ilgili ayetler neyi ifade eder?
++ Peygamber'in vefatından sonra devlet reisine geçen "Merkez-i Millet" otoritesini
+- Sadece Peygamber'in hayatındaki emirlerini
+- Masum imamlara itaati
+- İcmâya uymayı
+= Kur'âniyyûn'a göre Resûl'e itaat ayetleri "Merkez-i Millet" adını verdikleri otoriteyi ifade eder; bu otorite Peygamber'in vefatından sonra devlet reisine geçer ve dinde değişiklik yapabilir.
+
+? 8 | Kur'âniyyûn'a göre Cebrâil nedir?
++ Allah'ın peygamberlere gönderdiği kuvvettir
+- Vahiy meleğidir
+- Peygamberin aklıdır
+- Bir semboldür, gerçekliği yoktur
+= Kur'âniyyûn melek ve cinlere farklı yaklaşır; mesela Cebrâil'in Allah'ın peygamberlere gönderdiği kuvvet olduğunu söylerler.
+
+? 8 | Kur'âniyyûn'u hadis yönünden inceleyen kimdir?
++ İbrahim Hatiboğlu
+- Abdulhamit Birışık
+- Hâdim Hüseyin
+- Tevfik Sıdkî
+= Bunlara reddiyeler yazılmıştır: Hâdim Hüseyin'in el-Kur'âniyyûn kitabı, Abdulhamit Birışık'ın Hint Alt Kıtası Tefsir ve Düşünce Ekolleri; İbrahim Hatiboğlu da onları hadis yönünden incelemiştir.
+
+# ---------- 9. ünite ----------
+? 9 | Erkek ile kadın arasındaki farklılık hakkında hangisi doğrudur?
++ Kadının insanlık, şeref ve haysiyetiyle ilgili değildir; erkeğe bir üstünlük vermez
+- Erkeğin kadına mutlak üstünlüğünü gösterir
+- Sadece ibadetlerde erkeğe üstünlük verir
+- Kadının şahitliğinin hiç kabul edilmemesini gerektirir
+= Erkek ile kadın arasındaki farklılık esasen kadının insanlık, şeref ve haysiyetiyle ilgili bir durum değildir; bu farktan dolayı erkeğin kadına karşı herhangi bir üstünlüğü yoktur.
+
+? 9 | "Ey kadınlar topluluğu! Sadaka verin" talimatının amacı nedir?
++ Kadınları hayır yapmaya ve Allah'tan af istemeye çağırarak kulluğa teşvik etmek
+- Kadınları cezalandırmak
+- Zekâtın kadınlara farz olduğunu bildirmek
+- Kadınların malını kocalarına bırakmak
+= Efendimiz bu talimatıyla kadınları hayır yapmaya ve Allah'tan af istemeye çağırmak suretiyle kulluğa teşvik etmektedir.
+
+? 9 | "Cehennem halkının çoğunluğunun sizler olduğu bana gösterildi" ifadesi nasıl değerlendirilmelidir?
++ Amelî ve ahlâkî olgunlaştırma gayesine matuf bir korkutma ve uyarı
+- Kadınların potansiyel suçlu sayılması
+- Eşitlik ve adalet ilkesinin ihlali
+- Kadınların cehenneme mahkûm olduğunun kesin haberi
+= Bu ifade kadınları aşağılayan bir durum olarak değerlendirilemez; kulluğa teşvikle amelî ve ahlâkî olgunlaştırma gayesine matuf bir korkutma ve uyarıdır. Hadislerdeki ifadeler terhîb, tahvîf, vaaz ve irşaddır.
+
+? 9 | Efendimiz'in cehenneme girme sebebi olarak kadınlar açısından saydığı hususlar arasında hangisi yoktur?
++ Hadis rivayet etmek
+- Lanette bulunmak
+- Nankörlük yapmak
+- Cinsî arzuları kamçılayarak erkeğin aklını çelmek
+= Efendimiz cehenneme girmeye sebep olan hususları kadınlar açısından üç sebebe bağlamıştır: lanette bulunmak, nankörlük yapmak ve cinsî arzuları kamçılayarak erkeğin aklını çelmek.
+
+? 9 | "Aklı eksik" ifadesindeki eksiklik nerededir?
++ Aklın kendisinde ve özünde değil, fonksiyonunda ve tezahüründe
+- Doğuştan akıl gücünün noksanlığında
+- Aklın cevherinde
+- Bütün kadınların zekâsında
+= Kadının aklının eksikliği doğuştan akıl gücünün noksanlığı değildir; öz, cevher ve asıl itibariyle kadın da aynı akla sahiptir. Eksiklik aklın fonksiyonunda ve tezahüründedir.
+
+? 9 | Kadınların din bakımından eksik olmaları neyle ilgilidir?
++ Namaz, oruç gibi bazı ibadetleri yapmalarına engel olan hayız halleriyle
+- İmanlarının zayıf olmasıyla
+- Daha az sevap almalarıyla
+- Dinî ilimleri öğrenememeleriyle
+= Kadınların din bakımından eksik olmaları, namaz ve oruç gibi bazı ibadetleri yapmalarına engel olan hayız halleriyle alakalıdır.
+
+? 9 | Namaz kılan, oruç tutan kadın "ekmel" ise özel halinde namazını kılmayan kadın nasıl nitelenir?
++ Kâmil
+- Nâkıs
+- Âsî
+- Fâsık
+= Namaz kılan, oruç tutan kadın "ekmel" durumda iken özel halinde namazını kılmayan kadın onun dûnunda "kâmil" kabul edilir; eksiklik nisbîdir.
+
+? 9 | "Bütün hakkında verilen bir hükmün, o bütünün tüm fertlerine şâmil kılınamayacağı" ilkesi bu konuda ne için kullanılmıştır?
++ Hadisin bütün kadınları içine alan mutlak bir hüküm olarak anlaşılmaması için
+- Hadisin zayıf olduğunu göstermek için
+- Kadınların şahitliğini reddetmek için
+- Hadisin mensuh olduğunu göstermek için
+= Hadis bütün kadınları içine alan mutlak bir hüküm olarak anlaşılmamalıdır; bu bir usul kâidesidir ve erkeklerden daha akıllı, yetenekli, dindar nice kadın vardır.
+
+? 9 | Şahitlikte bir erkek yerine iki kadının istenmesinin sebebi nedir?
++ Duygusallık ve heyecanın unutma ya da yanılmaya yol açabilme ihtimali
+- Kadınların akli eksikliği
+- Kadınların şahitliğinin dinen geçersiz olması
+- Kadınların yalan söyleme ihtimali
+= Kısaca şahitlikte iki kadının istenmesinin sebebi akli eksiklik değil, duygusallık ve heyecanın unutma ya da yanılmaya yol açabilme ihtimalidir; biri yanılırsa öteki hatırlatır.
+
+# ---------- 10. ünite ----------
+? 10 | Mehdî hadisleri yaklaşık kaç sahâbîden nakledilmiştir?
++ Otuza yakın
+- On kadar
+- Yüzden fazla
+- Sadece üç
+= Mehdî hadisleri otuza yakın sahâbîden nakledilmiştir; içlerinde hasen-sahih, zayıf ve mevzû hadis vardır.
+
+? 10 | Mehdî hadislerinin manevî tevatüre ulaşan bölümü hangisidir?
++ Mehdî'nin zuhuru ve adaleti tesis edecek olması
+- Soyu ve ismi
+- Nereden çıkacağı
+- Kaç yıl kalacağı
+= Mehdî hadisleri manevî mütevâtir derecesine ulaşmıştır; ancak manevî tevatüre ulaşan bölüm Mehdî'nin zuhuru ve adaleti tesis edecek olmasıdır. Vasıflarına dair hadisler ihticâca uygun değildir.
+
+? 10 | Mehdî hadislerinin manevî mütevâtir olması inkâr edeni küfre sokar mı?
++ Sokmaz; bu mütevâtirlik "bedihî mütevâtir" değil, sened çokluğuna dayalıdır
+- Sokar; çünkü mütevâtiri inkâr küfürdür
+- Sadece Şia'ya göre sokar
+- Sadece Buhârî'deki rivayetleri inkâr eden küfre girer
+= Mehdî hadislerinin manevî mütevâtir olması inkâr edeni küfre sokmaz; ileri sürülen mütevâtirlik kesin bilgi ifade eden "bedihî mütevâtir" değil, sened çokluğuna dayalıdır ve ittifakî değildir.
+
+? 10 | Sadece 8 Mehdî rivayetinin sahih veya hasen olduğunu tespit eden kimdir?
++ Bestevî
+- Tirmizî
+- İbn Kesîr
+- Elbânî
+= Bestevî sadece 8 rivayetin sahih veya hasen olduğunu tespit etmiştir.
+
+? 10 | Deccâl ile ilgili rivayetlerin tevâtür derecesine ulaştığını belirten hadis âlimleri kimlerdir?
++ Tirmizî ve İbn Kesîr
+- Buhârî ve Müslim
+- Bestevî ve Elbânî
+- Muhammed Abduh ve Reşîd Rızâ
+= Hadis âlimlerinden Tirmizî ve İbn Kesîr, Deccâl rivayetlerinin birçok sahâbî tarafından nakledildiğini ve tevâtür derecesine ulaştığını belirtmişlerdir.
+
+? 10 | Deccâl hadisleri neden nüzûl-i Îsâ rivayetleriyle bağlantılıdır?
++ Hadislerde Deccâl'in Hz. İsa tarafından öldürüleceği bildirildiği için
+- İkisi de Kur'an'da açıkça geçtiği için
+- İkisini de aynı sahâbî rivayet ettiği için
+- İkisi de Mehdî'nin vasıflarını anlattığı için
+= Hadislerde Deccâl'in Hz. İsa tarafından öldürüleceği bildirilmektedir; bu nedenle nüzûl-i Îsâ rivayetlerini mütevâtir kabul eden âlimler Deccâl'in çıkışını da kabul etmişlerdir.
+
+? 10 | Nüzûl-i Îsâ'ya dair 1. görüşü (ruh ve bedeniyle yükseltilip inecek) benimseyenler kimlerdir?
++ Ehl-i Sünnet kelamcılar, Selefiyye ve Şia
+- Mu'tezile kelamcıları ve Ahmed Emin
+- Muhammed Abduh ve Reşîd Rızâ
+- Kâdiyânîler
+= 1. görüş ayetler ve tevâtür derecesine ulaşan hadislerle desteklenir; Ehl-i Sünnet kelamcılar ile Selefiyye ve Şia tarafından benimsenir.
+
+? 10 | Nüzûl-i Îsâ'ya dair 2. görüşe göre İsa'nın tekrar gelişi hangi ilkeye aykırıdır?
++ Hatm-i nübüvvet ilkesine ve Sünnetullah'a
+- Tevhid ilkesine
+- Kıyamet alametlerine
+- Kader inancına
+= 2. görüşe göre nüzûl-i Îsâ hadisleri âhâddır, âyetlere aykırıdır; ayrıca İsa'nın tekrar gelişi hatm-i nübüvvet ilkesine ve Sünnetullah'a aykırıdır.
+
+? 10 | Nüzûl hadislerinin "Hz. İsa'nın manevî şahsiyetinin ve getirdiği değerlerin yeniden canlanması" şeklinde te'vil edilmesi hangi görüşe aittir?
++ 3. görüş (Muhammed Abduh, M. Reşîd Rızâ)
+- 1. görüş (Ehl-i Sünnet kelamcılar)
+- 2. görüş (Mu'tezile kelamcıları)
+- 4. görüş (Kâdiyânîler)
+= 3. görüşe göre Hz. İsa'nın ruhu tabiî ölümle kabzedilmiştir; hadisler bütünüyle reddedilmez, manevî şahsiyetin ve değerlerin canlanması şeklinde te'vil edilir. Abduh ve Reşîd Rızâ bu görüştedir.
+
+? 10 | Nüzûl-i Îsâ konusundaki ihtilafların temel nedeni nedir?
++ Kur'an'da açık beyanın bulunmaması ve "teveffî" ifadesinin farklı yorumlanması
+- Hadislerin hepsinin uydurma olması
+- Sahâbenin bu konuda hiç rivayette bulunmaması
+- Mezheplerin siyasî rekabeti
+= İhtilafların temel nedeni Kur'an'da buna dair açık beyanın bulunmaması ve "teveffî" ifadesinin canını aldı, kaldırdı, ecelini tamamladı şeklinde farklı yorumlanmasıdır.
